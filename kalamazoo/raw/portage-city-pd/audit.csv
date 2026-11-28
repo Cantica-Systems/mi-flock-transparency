@@ -1,7 +1,4 @@
 "id","searchDate","networkCount","caseNumber","offenseType"
-"a733abc4-10bd-4558-9fe8-40319901a3a9","2026-10-28T06:17:53.146Z","6","99321","Arson"
-"81384489-cf2f-4fb5-93ac-c8d66b661321","2026-10-28T14:42:16.849Z","275","26-37611","Welfare Check"
-"48d6142d-5337-4bcd-a8aa-cc4dacacfac9","2026-10-28T15:48:20.179Z","933","26-37611","Welfare Check"
 "0d746686-a38a-428b-a934-103f373ae580","2026-10-29T18:22:10.031Z","5","26-12543","Weapons Offense (Guns/Shots Fired)"
 "a265bbf0-b659-400c-a9f3-9738be92b8a4","2026-10-29T19:43:17.522Z","938","26-12543","Weapons Offense (Guns/Shots Fired)"
 "14f54633-aa15-4b8d-a59a-b8c774331948","2026-10-30T13:33:25.686Z","1","26-30554","Larceny/Theft Offenses"
@@ -160,3 +157,4 @@
 "f5c9a837-661b-4a3a-8969-78c1081326b8","2026-11-25T20:51:37.197Z","1","26-41323","Stolen Property Offenses"
 "d5770f05-22c3-483a-a0c5-edcc980c9cc8","2026-11-26T06:46:01.342Z","1","ktpd 26-19000","Burglary/Breaking & Entering"
 "a46dc677-814e-4d37-9d0d-c911cc36d043","2026-11-26T07:41:57.093Z","3","ktpd 26-19000","Burglary/Breaking & Entering"
+"2c3d6747-efd7-4bd6-9383-1b09c022499a","2026-11-27T23:56:33.999Z","1","2641579","Hit and Run/Car Accident"
