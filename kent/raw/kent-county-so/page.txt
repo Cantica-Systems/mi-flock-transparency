@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Fri Nov 27 2026
+Last updated: Sat Nov 28 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-865,203
+867,916
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-975
+934
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-6,185
+6,125
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -1193,6 +1193,7 @@ Town & Country MO PD
 Traverse City MI PD
 Treasure Island FL PD
 Trenton IL PD
+Trousdale County TN SO
 Troy MI PD
 Truesdale MO PD
 Tuscarawas County OH SO

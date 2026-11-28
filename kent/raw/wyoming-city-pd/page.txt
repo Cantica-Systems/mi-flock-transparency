@@ -6,7 +6,7 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Fri Nov 27 2026
+Last updated: Sat Nov 28 2026
 
 Overview
 
@@ -97,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-524,910
+526,156
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-327
+324
 
 Hotlists Alerted On
 
@@ -115,7 +115,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-7,298
+7,211
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.

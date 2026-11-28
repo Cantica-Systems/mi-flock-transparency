@@ -1,16 +1,16 @@
 # Kent County Flock snapshots
 
-Last updated: 2026-11-27 21:03 UTC
+Last updated: 2026-11-28 21:04 UTC
 
 | Agency | Updated | Cameras | Vehicles (30d) | Searches | Hotlist hits | Outbound | Inbound | New audit rows |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [Grand Rapids MI PD](data/grand-rapids-city-pd/) | Fri Nov 27 2026 | 29 | 464,811 | 666 | 6,549 | 1,611 | 1,138 | 27 |
-| [Kent County MI SO](data/kent-county-so/) | Fri Nov 27 2026 | 62 | 865,203 | 975 | 6,185 | 476 | 665 | 31 |
-| [Walker MI PD](data/walker-city-pd/) | Fri Nov 27 2026 | 7 | 176,608 | 55 | 369 | 166 | 426 | 0 |
-| [Wyoming MI PD](data/wyoming-city-pd/) | Fri Nov 27 2026 | 44 | 524,910 | 327 | 7,298 | 1,654 | 606 | 1 |
-| [Grandville PD MI](data/grandville-city-pd/) | Fri Nov 27 2026 | 9 | 164,160 | 63 | 241 | 1,577 | 226 | 0 |
-| [Lowell MI PD](data/lowell-city-pd/) | Fri Nov 27 2026 | 4 | 99,391 | 13 | 66 | 202 | 204 | 0 |
-| [Rockford Dept of Public Safety MI](data/rockford-dps/) | Fri Nov 27 2026 | 3 | 91,501 | 13 | 86 | 204 | 305 | 1 |
+| [Grand Rapids MI PD](data/grand-rapids-city-pd/) | Sat Nov 28 2026 | 29 | 464,929 | 645 | 6,395 | 1,611 | 1,138 | 24 |
+| [Kent County MI SO](data/kent-county-so/) | Sat Nov 28 2026 | 62 | 867,916 | 934 | 6,125 | 476 | 666 | 19 |
+| [Walker MI PD](data/walker-city-pd/) | Sat Nov 28 2026 | 7 | 170,502 | 53 | 377 | 166 | 426 | 0 |
+| [Wyoming MI PD](data/wyoming-city-pd/) | Sat Nov 28 2026 | 44 | 526,156 | 324 | 7,211 | 1,654 | 606 | 5 |
+| [Grandville PD MI](data/grandville-city-pd/) | Sat Nov 28 2026 | 9 | 168,099 | 54 | 232 | 1,577 | 226 | 0 |
+| [Lowell MI PD](data/lowell-city-pd/) | Sat Nov 28 2026 | 4 | 99,090 | 13 | 67 | 202 | 204 | 0 |
+| [Rockford Dept of Public Safety MI](data/rockford-dps/) | Sat Nov 28 2026 | 3 | 91,331 | 13 | 87 | 204 | 305 | 0 |
 
 Search audits are append-only monthly CSVs (`data/<agency>/YYYY-MM.csv`), partitioned on search time.
 Share lists are the current portal snapshot; `git log -p` is the history.
