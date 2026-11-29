@@ -1,6 +1,4 @@
 "id","searchDate","networkCount","offenseType"
-"46cb6f0d-3885-463b-850b-c284c90fb513","2026-10-29T04:04:24.684Z","2","Hit and Run/Car Accident"
-"4e351226-f3d9-45ed-9da1-d4d587cdd6d2","2026-10-29T04:53:28.245Z","1","Hit and Run/Car Accident"
 "5f31100b-6604-441c-904a-811a53f2b441","2026-10-30T14:32:26.923Z","4","Stolen Property Offenses"
 "92370dfa-f61f-43b1-9e4f-44ad63788e9c","2026-10-31T00:28:27.209Z","227","Obstructing the Police (Fleeing/Eluding)"
 "b092ef7c-b693-4342-bca8-60823ad81009","2026-10-31T04:51:18.625Z","2","Motor Vehicle Theft/Stolen"
@@ -37,3 +35,6 @@
 "dfdbaf46-e98c-4d7f-a8f3-560091b8fc09","2026-11-26T07:15:17.258Z","2","Hit and Run/Car Accident"
 "09d66589-d8d4-4b1c-b7e5-274c56221683","2026-11-26T21:08:48.126Z","4","Hit and Run/Car Accident"
 "ace832f7-3851-4250-9b00-ec0206607e3d","2026-11-27T01:36:13.991Z","5","Missing/Endangered Person/Runaway"
+"e7d32708-1357-418d-9756-d4ee3af3b6d5","2026-11-28T09:42:30.696Z","2","Weapons Offense (Guns/Shots Fired)"
+"8fd80cda-455e-4190-880e-a02af5c0cbe6","2026-11-28T18:06:05.514Z","4","Weapons Offense (Guns/Shots Fired)"
+"1a50bf74-708a-43da-9aa0-700162c54371","2026-11-28T19:35:08.104Z","229","Weapons Offense (Guns/Shots Fired)"
