@@ -1,8 +1,4 @@
 "id","userId","searchDate","networkCount","offenseType"
-"6f53e496-9b66-4126-b7da-2a76db207d6a","***","2026-10-30T11:15:43.114Z","318","Larceny/Theft Offenses"
-"ad8a6bb5-9bdd-4a01-b9b1-006e2d8c4c64","***","2026-10-30T13:55:21.017Z","5199","Larceny/Theft Offenses"
-"bb1297c5-222b-4020-b79c-666fb17703d4","***","2026-10-30T14:20:43.479Z","318","Larceny/Theft Offenses"
-"f81c90f3-a159-4201-8185-00cf9af22a84","***","2026-10-30T16:50:58.806Z","3","Larceny/Theft Offenses"
 "0fe7d4c1-373a-4fab-9e33-b48ae4face17","***","2026-10-31T04:48:07.434Z","1","Hit and Run/Car Accident"
 "9b9438e3-b4ba-4e78-ad8a-953f819e41f4","***","2026-11-01T16:05:53.082Z","13","Larceny/Theft Offenses"
 "dc0f8b99-3ea4-4298-aa41-7fcfc52f9668","***","2026-11-01T16:09:18.922Z","1","Larceny/Theft Offenses"
@@ -45,3 +41,4 @@
 "3ccac87d-262b-4ac1-b668-04098e7adb1b","***","2026-11-24T00:17:01.958Z","316","Driving Under the Influence (DUI/DWI/OWI/OVI)"
 "db7d998b-4a24-45c9-9287-efc3985c2cbf","***","2026-11-24T02:02:11.678Z","1","Financial Crime (Embezzlement/Fraud)"
 "289971da-7927-4082-9389-985563f0d9bb","***","2026-11-28T04:00:58.564Z","1","Stolen Property Offenses"
+"976717af-bcae-41b7-a02b-b5f719fac242","***","2026-11-29T17:06:33.273Z","1","Hit and Run/Car Accident"

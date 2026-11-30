@@ -6,7 +6,7 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Sun Nov 29 2026
+Last updated: Mon Nov 30 2026
 
 Overview
 
@@ -97,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-526,052
+522,078
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-317
+313
 
 Hotlists Alerted On
 
@@ -115,7 +115,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-7,110
+7,021
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -1428,7 +1428,6 @@ San Diego County District Attorney
 Sandusky County SO OH
 Sandusky OH PD
 Sangamon County IL SO
-Santa Ana CA PD
 Santa Claus IN PD
 Santa Rosa County FL SO
 Sarasota County FL SO

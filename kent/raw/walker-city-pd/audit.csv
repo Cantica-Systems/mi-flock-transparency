@@ -1,6 +1,4 @@
 "id","searchDate","networkCount","offenseType"
-"9909e509-eed0-4dcb-b070-6d1c4a8443a7","2026-10-30T04:13:55.711Z","23","Weapons Offense (Guns/Shots Fired)"
-"65cabeb7-50f7-4b69-9aa3-ec8957fe6f79","2026-10-30T13:43:33.102Z","23","Financial Crime (Embezzlement/Fraud)"
 "ab504670-3549-4a04-a025-32c73e56cfbd","2026-11-01T10:09:13.667Z","2","Assault/Battery Offenses"
 "5ad26279-049f-4cba-9b08-a79eb267a829","2026-11-03T00:56:07.428Z","23","Criminal Motor Vehicle Offense (incl. Road Rage/Reckless)"
 "8097bd39-5d12-4c0b-8763-4d24883dc410","2026-11-03T05:34:32.357Z","23","Motor Vehicle Theft/Stolen"
@@ -50,3 +48,5 @@
 "24d40d8f-31d7-443d-bdea-4cd940d0b79e","2026-11-24T01:02:04.543Z","23","Welfare Check"
 "6d30a614-921a-46b8-8c85-de79d1c92149","2026-11-24T01:30:55.200Z","2","Missing/Endangered Person/Runaway"
 "3b45388a-c97b-46ec-bf2d-0c9a8632d155","2026-11-28T15:29:55.733Z","23","Drugs/Narcotics"
+"4d9de433-6be9-4506-bd9a-d9fd98e7522e","2026-11-29T17:03:29.856Z","23","Drugs/Narcotics"
+"d638e9b8-3bc1-41db-b9d6-0dfed7998d41","2026-11-29T21:17:39.218Z","14","Hit and Run/Car Accident"
