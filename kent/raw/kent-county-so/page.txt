@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Mon Nov 30 2026
+Last updated: Tue Dec 01 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-864,158
+863,389
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-977
+1,006
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,993
+5,980
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -704,8 +704,10 @@ Corydon IN PD
 Covert Township PD MI
 Crainville IL PD
 Crawford County IL SO
+Crawford County WI SO
 Crawfordsville IN PD
 Crest Hill IL PD
+Crestwood MO PD
 Creve Coeur IL PD
 Cross Plains TN PD
 Crown Point IN PD
@@ -727,6 +729,7 @@ Dickson TN PD
 Dolton IL PD
 Douglas County IL SO
 Dubois County IN SO
+Dubuque IA PD
 Dunwoody GA PD
 DuPage County IL SO
 East Peoria IL PD
@@ -948,6 +951,7 @@ Marion IL PD
 Marion IN PD
 Markham IL PD
 Markle IN PD
+Marshall County Drug Task Force WV
 Martins Ferry OH PD
 Maryland Heights MO PD
 Marysville MI PD
@@ -1134,6 +1138,7 @@ Sawyer County WI SO
 Schoolcraft College MI PD
 Schuyler Co. IL SO
 SEMO Drug Task Force MO
+Sevier County TN SO
 Sevierville TN PD
 Seymour IN PD
 Shelby County IL SO

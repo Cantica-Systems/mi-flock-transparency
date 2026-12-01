@@ -6,7 +6,7 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Mon Nov 30 2026
+Last updated: Tue Dec 01 2026
 
 Overview
 
@@ -97,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-522,078
+522,662
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-313
+319
 
 Hotlists Alerted On
 
@@ -115,7 +115,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-7,021
+6,943
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -212,7 +212,6 @@ Batavia NY PD
 Batavia OH PD
 Battle Creek MI PD
 Bay St. Louis MS PD
-Bayfield County WI SO
 Beachwood OH PD
 Beaver Dam WI PD
 Bedford County TN SO
@@ -568,7 +567,6 @@ Fletcher NC PD
 Flint MI PD
 Flint Township MI PD
 Flora- IL - PD
-Florence Co. WI SO
 Florence KY PD
 Florissant MO PD
 Flossmoor IL PD
@@ -1164,6 +1162,7 @@ Niagara Frontier Transit Authority (NFTA) PD
 Niceville FL PD
 Nicholasville KY PD
 NICTD - IN PD
+Niles MI PD
 Niles OH PD
 Noble County OH SO
 Noblesville IN PD
@@ -1173,7 +1172,6 @@ Normandy MO PD
 North Aurora IL PD
 North Charleston SC PD
 North County Cooperative MO PD
-North Manchester IN PD
 North Missouri Drug Task Force MO
 North MO DTF Brookfield MO PD
 North Muskegon MI PD
@@ -1935,7 +1933,6 @@ Fishers IN PD
 Flat Rock MI PD
 Flint MI PD
 Flint Township MI PD
-Florence Co. WI SO
 Florissant MO PD
 Floyd County IN SO
 Flushing City MI PD
@@ -1966,6 +1963,7 @@ Glencoe AL PD
 Glendale OH PD
 Gogebic County MI SO
 Golf Manor OH PD
+Goodlettsville TN PD
 Goshen IN PD
 Grand Beach/Michiana MI PD
 Grand Blanc Twp MI PD

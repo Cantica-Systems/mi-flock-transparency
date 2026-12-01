@@ -6,7 +6,7 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Mon Nov 30 2026
+Last updated: Tue Dec 01 2026
 
 Overview
 
@@ -106,13 +106,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-463,631
+462,754
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
 Total user search sessions over the last 30 days.
 
-640
+664
 
 Hotlists Alerted On
 
@@ -124,16 +124,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-6,062
+5,905
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Drugs/Narcotics
-Obstructing the Police (Fleeing/Eluding)
 Assault/Battery Offenses (Domestic)
+Obstructing the Police (Fleeing/Eluding)
 Wanted Person (Arrest Warrant/Fugitive)
-Motor Vehicle Theft/Stolen
+Weapons Offense (Guns/Shots Fired)
 
 Sharing Network Data With
 
@@ -1405,7 +1405,6 @@ San Diego County District Attorney
 Sandusky County SO OH
 Sandusky OH PD
 Sangamon County IL SO
-Santa Ana CA PD
 Santa Claus IN PD
 Santa Rosa County FL SO
 Sarasota FL PD
