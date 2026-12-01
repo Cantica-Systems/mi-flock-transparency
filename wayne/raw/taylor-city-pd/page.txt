@@ -5,7 +5,7 @@ Visit Flock
 Taylor MI PD
 Transparency Portal
 
-Last updated: Mon Nov 30 2026
+Last updated: Tue Dec 01 2026
 
 Overview
 
@@ -108,13 +108,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-697,289
+697,325
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-342
+334
 
 Hotlists Alerted On
 
@@ -126,7 +126,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,966
+4,923
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -134,8 +134,8 @@ Offense Types used for LPR searches in the last 30 days.
 Motor Vehicle Theft/Stolen
 Wanted Person (Arrest Warrant/Fugitive)
 Obstructing the Police (Fleeing/Eluding)
-Weapons Offense (Guns/Shots Fired)
 Stolen Property Offenses
+Weapons Offense (Guns/Shots Fired)
 Policy & Trust
 
 What's Detected
