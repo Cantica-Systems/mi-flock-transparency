@@ -1,6 +1,4 @@
 "id","userId","searchDate","networkCount","offenseType"
-"9b9438e3-b4ba-4e78-ad8a-953f819e41f4","***","2026-11-01T16:05:53.082Z","13","Larceny/Theft Offenses"
-"dc0f8b99-3ea4-4298-aa41-7fcfc52f9668","***","2026-11-01T16:09:18.922Z","1","Larceny/Theft Offenses"
 "87552167-9550-4973-aeae-60380cee2ee6","***","2026-11-02T04:48:37.584Z","5","Obstructing the Police (Fleeing/Eluding)"
 "220e0e61-f01c-4703-b98b-6ab4a106f567","***","2026-11-02T05:02:18.853Z","1","Obstructing the Police (Fleeing/Eluding)"
 "321fe108-32b4-4544-b9c5-35e73a04167a","***","2026-11-02T05:02:44.245Z","1","Obstructing the Police (Fleeing/Eluding)"
@@ -43,3 +41,4 @@
 "976717af-bcae-41b7-a02b-b5f719fac242","***","2026-11-29T17:06:33.273Z","1","Hit and Run/Car Accident"
 "61147209-b441-42c7-bfa8-b16bde697b5a","***","2026-11-30T04:07:35.971Z","1","Financial Crime (Embezzlement/Fraud)"
 "4139d1b4-cea7-4230-8a43-a3b9692afb32","***","2026-11-30T19:07:02.363Z","4","Larceny/Theft Offenses"
+"b983aaf9-ce12-4601-89a9-50c9ca86e8c1","***","2026-12-01T14:10:56.335Z","13","Larceny/Theft Offenses"

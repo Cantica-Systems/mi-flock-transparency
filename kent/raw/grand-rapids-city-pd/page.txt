@@ -6,7 +6,7 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Tue Dec 01 2026
+Last updated: Wed Dec 02 2026
 
 Overview
 
@@ -106,13 +106,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-462,754
+462,964
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
 Total user search sessions over the last 30 days.
 
-664
+680
 
 Hotlists Alerted On
 
@@ -124,7 +124,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-5,905
+5,793
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -220,7 +220,6 @@ Batavia NY PD
 Batavia OH PD
 Battle Creek MI PD
 Bay St. Louis MS PD
-Bayfield County WI SO
 Beachwood OH PD
 Beaver Dam WI PD
 Bedford County TN SO
@@ -563,7 +562,6 @@ Fletcher NC PD
 Flint MI PD
 Flint Township MI PD
 Flora- IL - PD
-Florence Co. WI SO
 Florence KY PD
 Florissant MO PD
 Flossmoor IL PD
@@ -1154,7 +1152,6 @@ North Aurora IL PD
 North Chicago IL PD
 North County Cooperative MO PD
 North Londonderry Township PA PD
-North Manchester IN PD
 North Missouri Drug Task Force MO
 North MO DTF Brookfield MO PD
 North Muskegon MI PD
@@ -1820,7 +1817,6 @@ Berkeley County SC SO
 Berrien County MI SO
 Bessemer City NC PD
 Beverly Hills MI PD
-Bexley OH PD
 Biltmore Forest NC PD
 Binghamton City NY PD
 Birmingham MI PD
@@ -1970,7 +1966,6 @@ Crystal City MO PD
 Crystal Lake IL PD
 CSX Railroad PD
 Cumberland Metro IN PD
-Cumberland WI PD
 Cumming GA PD
 Currituck County NC SO
 Cuyahoga Heights OH PD
@@ -2067,7 +2062,6 @@ Flat Rock MI PD
 Flint MI PD
 Flint Township MI PD
 Flora- IL - PD
-Florence Co. WI SO
 Florence County SC SO
 Florida Atlantic University FL PD
 Florida City FL PD
@@ -2120,7 +2114,6 @@ Georgetown IN PD
 Georgetown SC PD
 Georgia Dept. of Corrections Intelligence Unit (GA)
 Germantown TN PD
-Gibson County TN SO
 Giles County TN SO
 Glades County FL SO
 Glasgow KY PD
@@ -2128,6 +2121,7 @@ Glendale OH PD
 Glenwood IL PD
 Gogebic County MI SO
 Golf Manor OH PD
+Goodlettsville TN PD
 Goose Creek SC PD
 Goshen IN PD
 Grand Beach/Michiana MI PD
@@ -2712,7 +2706,6 @@ St. Matthews KY PD
 Stanley NC PD
 Statesboro GA PD
 Steger IL PD
-Sterling Heights MI PD
 Steubenville OH PD
 Stow OH PD
 Strongsville OH PD

@@ -5,7 +5,7 @@ Visit Flock
 Lowell MI PD
 Transparency Portal
 
-Last updated: Tue Dec 01 2026
+Last updated: Wed Dec 02 2026
 
 Overview
 
@@ -82,7 +82,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-97,209
+96,825
 
 Number of Searches
 
@@ -100,7 +100,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-74
+76
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -376,7 +376,6 @@ Farmington Hills MI PD
 Farmington MI DPS
 Flint MI PD
 Flint Township MI PD
-Florence Co. WI SO
 Florissant MO PD
 Flushing City MI PD
 Forest Park OH PD
@@ -388,6 +387,7 @@ Garden City MI PD
 Garrard County KY SO
 Genesee County MI SO
 Gogebic County MI SO
+Goodlettsville TN PD
 Grand Beach/Michiana MI PD
 Grand Blanc Twp MI PD
 Grand Rapids MI PD
@@ -494,7 +494,6 @@ Springport Twp MI PD
 St. Clair County MI SO
 St. Clair MI PD
 Steger IL PD
-Sterling Heights MI PD
 Sturgis MI PD
 Sullivan County IN SO
 Sumpter Twp MI PD
