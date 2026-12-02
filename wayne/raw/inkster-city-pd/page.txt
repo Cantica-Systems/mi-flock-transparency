@@ -5,7 +5,7 @@ Visit Flock
 Inkster MI PD
 Transparency Portal
 
-Last updated: Tue Dec 01 2026
+Last updated: Wed Dec 02 2026
 
 Overview
 
@@ -85,7 +85,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-666
+649
 Missing Persons, Auto Theft, Accidents- Leaving the Scene.
 
 Offense Types used for LPR searches in the last 30 days.
@@ -275,7 +275,6 @@ Ferndale MI PD [INACTIVE]
 Flat Rock MI PD
 Flint MI PD
 Flint Township MI PD
-Florence Co. WI SO
 Florissant MO PD
 Flushing City MI PD
 Forest Park OH PD
@@ -287,6 +286,7 @@ Garden City MI PD
 Garrard County KY SO
 Genesee County MI SO
 Gogebic County MI SO
+Goodlettsville TN PD
 Goshen IN PD
 Grand Beach/Michiana MI PD
 Grand Blanc Twp MI PD

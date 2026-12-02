@@ -1,5 +1,4 @@
 "id","searchDate","networkCount","offenseType"
-"b2781e2b-0c33-4020-ab05-6e2166a0b44e","2026-11-01T07:09:30.558Z","202","Traffic Infraction"
 "34048d38-b346-496b-8782-074c4be92fb8","2026-11-03T17:04:22.193Z","5127","Stolen Property Offenses"
 "e19e34c9-84a2-4d0c-bf0e-ff98be6aef02","2026-11-06T17:41:59.820Z","7","Larceny/Theft Offenses"
 "fcc2c566-e411-4e65-beda-9188db1cdb66","2026-11-06T18:00:06.794Z","4","Larceny/Theft Offenses"
@@ -29,3 +28,4 @@
 "1a50bf74-708a-43da-9aa0-700162c54371","2026-11-28T19:35:08.104Z","229","Weapons Offense (Guns/Shots Fired)"
 "77b32030-650a-49cb-8789-c86009f2a7ba","2026-11-29T01:47:35.241Z","264","Weapons Offense (Guns/Shots Fired)"
 "1126b03a-df34-41b0-b098-071d4e1606e2","2026-11-29T02:00:55.936Z","4","Weapons Offense (Guns/Shots Fired)"
+"bfde5dff-5e14-4e1c-9ef3-56d1245195b4","2026-12-01T01:30:05.138Z","5","Illegal Dumping/Littering"
