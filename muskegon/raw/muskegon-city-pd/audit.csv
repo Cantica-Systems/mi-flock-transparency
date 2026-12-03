@@ -1,6 +1,4 @@
 "id","userId","searchDate","networkCount","offenseType"
-"b5d72f8e-1267-4b49-8291-04879d347711","***","2026-11-02T22:59:01.028Z","2","Weapons Offense (Guns/Shots Fired)"
-"e0bc4439-0b65-4508-94da-bc0e2f3eb1d3","***","2026-11-02T23:00:33.539Z","938","Weapons Offense (Guns/Shots Fired)"
 "4b737de1-8017-4166-aa50-a109df74f802","***","2026-11-03T01:56:49.769Z","2","Hit and Run/Car Accident"
 "64fec8bc-afe8-4cb4-b040-345b3274df0d","***","2026-11-03T03:46:23.983Z","914","Drugs/Narcotics"
 "2a8e1a27-991b-4ef3-90c2-9c8505d2f80b","***","2026-11-03T04:03:51.891Z","914","Drugs/Narcotics"
@@ -81,3 +79,4 @@
 "8b826764-f28b-4008-99ce-7b32793cbcb1","***","2026-12-01T09:09:14.614Z","2","Motor Vehicle Theft/Stolen"
 "4712c4b1-f839-4e24-ae6e-412fd3c16df4","***","2026-12-01T09:20:35.743Z","5189","Motor Vehicle Theft/Stolen"
 "74293035-18e1-49aa-8655-443e7ce7d499","***","2026-12-01T19:54:35.768Z","2","Child Abuse/Neglect"
+"b8ee223f-949b-46e8-9b8a-7af390c47003","***","2026-12-02T09:40:07.402Z","916","Weapons Offense (Guns/Shots Fired)"
