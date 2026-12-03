@@ -26,4 +26,5 @@ captured_at,last_updated,retention,lpr_cameras,unique_vehicles,searches,hotlists
 2026-11-30T21:00:58Z,Mon Nov 30 2026,30 days,43,,40,"MI LEIN, NCMEC Amber Alert",701,101,263,40,2
 2026-12-01T21:01:10Z,Tue Dec 01 2026,30 days,43,,30,"MI LEIN, NCMEC Amber Alert",666,101,263,30,0
 2026-12-02T21:01:03Z,Wed Dec 02 2026,30 days,43,,30,"MI LEIN, NCMEC Amber Alert",649,101,263,30,1
+2026-12-03T21:01:41Z,Thu Dec 03 2026,30 days,43,,31,"MI LEIN, NCMEC Amber Alert",637,101,263,31,1
 backfill,,,,,,,,,,,0
