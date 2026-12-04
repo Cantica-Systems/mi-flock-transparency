@@ -6,7 +6,7 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Wed Dec 02 2026
+Last updated: Fri Dec 04 2026
 
 Overview
 
@@ -97,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-524,665
+527,464
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-327
+367
 
 Hotlists Alerted On
 
@@ -115,16 +115,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-6,841
+6,677
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Hit and Run/Car Accident
 Weapons Offense (Guns/Shots Fired)
-Motor Vehicle Theft/Stolen
-Wanted Person (Arrest Warrant/Fugitive)
+Missing/Endangered Person/Runaway
 Obstructing the Police (Fleeing/Eluding)
+Motor Vehicle Theft/Stolen
 
 Sharing Network Data With
 
@@ -1345,7 +1345,6 @@ Putnam County TN SO
 Puyallup WA PD
 Quincy IL PD
 Racine County WI Communications Center
-Racine WI PD
 Radcliff KY PD
 Radford City VA PD
 Raeford NC PD
@@ -1889,7 +1888,6 @@ Crystal City MO PD
 Crystal Lake IL PD
 Cumberland Metro IN PD
 Danville KY PD
-Davenport IA PD
 Davison Township MI PD
 Dearborn County IN SO
 Dearborn Heights MI PD
@@ -2275,6 +2273,7 @@ Solon OH PD
 South Bend IN PD
 South Central OH Major Crimes Unit
 South Sioux City NE PD
+Southern Ohio Drug Task Force (OH)
 Southfield MI PD
 Sparta TN PD
 Sparta WI PD

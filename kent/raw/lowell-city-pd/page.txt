@@ -5,7 +5,7 @@ Visit Flock
 Lowell MI PD
 Transparency Portal
 
-Last updated: Thu Dec 03 2026
+Last updated: Fri Dec 04 2026
 
 Overview
 
@@ -82,13 +82,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-96,397
+96,788
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-15
+13
 
 Hotlists Alerted On
 
@@ -100,7 +100,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-76
+78
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -108,8 +108,6 @@ Offense Types used for LPR searches in the last 30 days.
 Larceny/Theft Offenses
 Missing/Endangered Person/Runaway
 Hit and Run/Car Accident
-Stolen Property Offenses
-Motor Vehicle Theft/Stolen
 
 Sharing Network Data With
 
@@ -486,6 +484,7 @@ Shelbyville IN PD
 Sikeston MO DPS
 Slinger WI PD
 South Bend IN PD
+Southern Ohio Drug Task Force (OH)
 Southfield MI PD
 Spring Arbor MI PD
 Springdale OH PD

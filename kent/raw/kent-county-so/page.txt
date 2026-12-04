@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Thu Dec 03 2026
+Last updated: Fri Dec 04 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-868,093
+870,641
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,007
+1,038
 
 Hotlists Alerted On
 
@@ -99,13 +99,13 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,847
+5,803
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Larceny/Theft Offenses
 Motor Vehicle Theft/Stolen
+Larceny/Theft Offenses
 Wanted Person (Arrest Warrant/Fugitive)
 Financial Crime (Embezzlement/Fraud)
 Obstructing the Police (Fleeing/Eluding)
@@ -882,6 +882,7 @@ Iroquois IL SO
 Itasca IL PD
 Jackson County MI SO
 Jackson MI PD
+Jackson Township OH PD (Stark County)
 Jacksonville FL SO
 Jasper CO IL SO
 Jasper County IN SO
@@ -1087,7 +1088,6 @@ Park Forest IL PD
 Parke County IN SO
 Parma Heights OH PD
 Parma OH PD
-Paulding County OH SO
 Peachtree Corners GA Marshal's Office
 Pelham AL PD
 Pentwater MI PD
@@ -1107,6 +1107,7 @@ Port Clinton OH PD
 Port Huron MI PD
 Portage IN PD
 Portage MI PD
+Portage WI PD
 Porter County IN SO
 Porter IN PD
 Posen IL PD
@@ -1174,6 +1175,7 @@ Solon OH PD
 South Bend IN PD
 South Sioux City NE PD
 Southern Illinois University IL PD
+Southern Ohio Drug Task Force (OH)
 Southfield MI PD
 Sparta WI PD
 Speedway IN PD
@@ -1274,6 +1276,7 @@ White Lake Twp MI PD
 Whitestown IN PD
 Whitewater WI PD
 Whitley County IN Prosector
+Wickliffe OH PD
 Willoughby OH PD
 Willow Springs IL PD
 Wilmore KY PD
