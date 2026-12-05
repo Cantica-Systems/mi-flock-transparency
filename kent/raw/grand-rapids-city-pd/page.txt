@@ -6,7 +6,7 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Thu Dec 03 2026
+Last updated: Sat Dec 05 2026
 
 Overview
 
@@ -106,13 +106,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-462,799
+462,301
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
 Total user search sessions over the last 30 days.
 
-671
+672
 
 Hotlists Alerted On
 
@@ -124,7 +124,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-5,708
+5,558
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -1975,7 +1975,6 @@ Dandridge TN PD
 Danville KY PD
 Dare County NC SO
 Davenport FL PD
-Davenport IA PD
 Davie County NC SO
 Davie FL PD
 Davison Township MI PD
@@ -2033,7 +2032,6 @@ Elyria OH PD
 Englewood OH PD
 Enon OH PD
 Erie County OH SO
-Erwin NC PD
 Erwin TN PD
 Escambia County FL SO
 Eureka MO PD
@@ -2541,7 +2539,6 @@ Park Hills MO PD
 Parke County IN SO
 Parma Heights OH PD
 Parma OH PD
-Paulding County OH SO
 Peachtree City GA PD
 Pembroke NC PD
 Pensacola FL PD
@@ -2680,6 +2677,7 @@ South Bend IN Airport Transit PD
 South Bend IN PD
 South Central OH Major Crimes Unit
 Southern Illinois University IL PD
+Southern Ohio Drug Task Force (OH)
 Southfield MI PD
 Sparta TN PD
 Sparta WI PD
