@@ -5,7 +5,7 @@ Visit Flock
 Inkster MI PD
 Transparency Portal
 
-Last updated: Sat Dec 05 2026
+Last updated: Sun Dec 06 2026
 
 Overview
 
@@ -73,7 +73,7 @@ Number of Searches
 
 Total user search sessions over the last 30 days.
 
-30
+36
 
 Hotlists Alerted On
 
@@ -85,13 +85,13 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-621
+624
 Missing Persons, Auto Theft, Accidents- Leaving the Scene.
 
 Offense Types used for LPR searches in the last 30 days.
 
-Larceny/Theft Offenses
 Weapons Offense (Guns/Shots Fired)
+Larceny/Theft Offenses
 Hit and Run/Car Accident
 Stalking
 Assault/Battery Offenses (Domestic)
