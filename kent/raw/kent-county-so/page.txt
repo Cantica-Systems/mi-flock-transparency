@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Sun Dec 06 2026
+Last updated: Mon Dec 07 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-876,650
+869,932
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,066
+1,049
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,791
+5,821
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -1100,6 +1100,7 @@ Peru IN PD
 Pittsboro IN PD
 Plymouth MI PD
 Plymouth PD IN
+Plymouth Township MI PD
 Pokagon Tribal MI PD
 Polk County FL SO
 Port Clinton OH PD

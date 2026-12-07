@@ -6,7 +6,7 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Sat Dec 05 2026
+Last updated: Sun Dec 06 2026
 
 Overview
 
@@ -97,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-527,901
+528,566
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-364
+363
 
 Hotlists Alerted On
 
@@ -115,14 +115,14 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-6,711
+6,650
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Hit and Run/Car Accident
-Weapons Offense (Guns/Shots Fired)
 Missing/Endangered Person/Runaway
+Weapons Offense (Guns/Shots Fired)
 Obstructing the Police (Fleeing/Eluding)
 Motor Vehicle Theft/Stolen
 
