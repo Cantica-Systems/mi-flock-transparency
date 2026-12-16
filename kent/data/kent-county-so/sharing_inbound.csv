@@ -1,6 +1,7 @@
 organization
 [Federal] Indiana Dunes National Park IN PD
 [Federal] Tennessee Valley Authority Police
+Adairville KY PD
 Adams County IL SO
 Adams County IN SO
 Addison IL PD
@@ -77,6 +78,7 @@ Carlyle IL PD
 Carmel IN PD
 Carroll County OH SO
 Carrollton GA PD
+Carterville IL PD
 Cass County IN SO
 Cass County MI SO
 Cedar Lake IN PD
@@ -98,6 +100,7 @@ Clark County OH SO
 Clarksville IN PD
 Clawson MI PD
 Cleveland Metro Parks OH PD
+Clinton County SO - OH
 Clinton Township MI PD
 Clio MI PD
 Cobb County GA PD
@@ -106,6 +109,7 @@ Coles County IL SO
 College Park GA PD
 Columbus IN PD
 Cookeville TN PD
+Cooper County MO SO
 Copley Township OH PD
 Coral Springs FL PD
 Corydon IN PD
@@ -141,6 +145,7 @@ Dubois County IN SO
 Dubuque IA PD
 Dunwoody GA PD
 DuPage County IL SO
+East Lansing MI PD
 East Peoria IL PD
 Eastern Adams Regional PA PD
 Eastlake OH PD
@@ -158,6 +163,7 @@ Englewood OH PD
 Enon OH PD
 Erie County OH SO
 Euclid OH PD
+Eureka MO PD
 Evansville IN PD
 Fairfield Township OH PD
 Fairlawn OH PD
@@ -188,6 +194,8 @@ Fort Worth TX PD
 Frankenmuth MI PD - New Business
 Franklin County IL SO
 Franklin IN PD
+Franklin WI PD
+Franklin-Bingham Farms MI PD
 Fraser MI DPS
 Fruitport Township MI PD
 Fulshear TX PD
@@ -220,6 +228,7 @@ Graves County KY SO
 Grayslake IL PD
 Green Township OH PD
 Greencastle IN PD
+Greene County OH SO
 Greenfield IN PD
 Greenwood IN PD
 Griffith IN PD
@@ -248,7 +257,9 @@ Hazelwood MO PD
 Hazleton PA PD
 Hebron IN PD
 Hempstead Village NY PD
+Henderson County KY SO
 Henderson KY PD
+Hendersonville TN PD
 Hendry County FL SO
 Henry County GA PD
 Henry County IN SO
@@ -270,12 +281,14 @@ Howard County IN SO
 Huber Heights OH PD
 Hudson WI PD
 Huntington IN PD
+Huntsville AL PD
 Huron Township MI PD
 IA - Storm Lake PD
 IN - Angola PD
 IN - Noble County Prosecutors
 IN - Rensselaer PD
 Indian Hill OH PD
+Indian Hills KY PD
 Indiana Department of Corrections
 Indiana Department of Natural Resources
 Indiana State Police IN PD
@@ -408,7 +421,6 @@ Miramar FL PD
 Missouri City TX PD
 Missouri Department of Conservation
 Missouri Department of Public Safety
-Monmouth IL PD
 Monon IN PD
 Monroe County MI SO
 Monroe County WI SO
@@ -421,6 +433,7 @@ Mooresville IN PD
 Morgan County IN SO
 Morristown TN PD
 Morton Grove IL PD
+Moundsville WV PD
 Mount Morris Township PD MI
 Mount Vernon IN PD
 Mount Vernon OH PD
@@ -434,6 +447,7 @@ Muskegon MI PD
 Muskegon Township MI PD (Muskegon County)
 Napoleon OH PD
 Napoleon Twp MI PD
+Nelson County KY SO
 New Albany IN PD
 New Baden IL PD
 New Baltimore MI PD
@@ -441,16 +455,18 @@ New Bremen OH PD
 New Castle IN PD
 New Chicago IN PD
 New Knoxville OH PD
-New London OH PD
 New Paris OH PD
 Newark OH PD
 Newburgh Heights OH PD
 Newport TN PD
+Niagara Falls City NY PD
 Niagara Frontier Transit Authority (NFTA) PD
 Niceville FL PD
 Niles OH PD
 Noblesville IN PD
+Nolensville TN PD
 North Canton OH PD
+North County Cooperative MO PD
 North Ridgeville OH PD
 Northbrook IL PD
 Northfield OH PD
@@ -489,6 +505,7 @@ Palm Beach County FL SO
 Paris IL PD
 Paris TX PD
 Park Forest IL PD
+Park Hills MO PD
 Parke County IN SO
 Parma Heights OH PD
 Parma OH PD
@@ -498,6 +515,7 @@ Pentwater MI PD
 Peoria IL PD
 Peotone IL PD
 Perkins Township OH PD
+Perry County MO SO
 Perrysburg OH PD
 Perrysburg Twp OH PD
 Peru IL PD
@@ -534,6 +552,7 @@ Richfield OH PD
 Richland County SC SO
 Richland County WI SO
 Richland Village MI PD
+Richmond Heights MO PD
 Ridgeland MS PD
 River Rouge MI PD
 Riverside PD - OH
@@ -620,9 +639,11 @@ Tilton IL PD
 Tinley Park IL PD
 Tipp City OH PD
 Tippecanoe County IN SO
+Tipton IA PD
 Titusville FL PD
 Toledo OH PD
 Tolleson AZ PD
+Toronto OH PD
 Town & Country MO PD
 Traverse City MI PD
 Treasure Island FL PD
@@ -645,6 +666,7 @@ Vigo County IN SO
 Villa Park IL PD
 Village of Clearview WV PD
 Village of Dundee MI PD
+Village of French Island WI PD
 Virden IL PD
 Walker MI PD
 Walled Lake MI PD
@@ -659,6 +681,8 @@ Washington MO PD
 Waterford Township MI PD
 Watertown WI PD
 Waterville OH PD
+Wauconda IL PD
+Waukesha WI PD
 Wayland MI PD
 Wayne IL PD
 Webster Groves MO PD
@@ -693,6 +717,7 @@ Wood Dale IL PD
 Woodford County IL SO
 Woodlawn OH PD
 Wooster OH PD
+Wright City MO PD
 Wyandot County OH SO
 Wyandotte MI PD
 Wyoming MI PD

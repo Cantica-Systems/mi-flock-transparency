@@ -6,14 +6,14 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Mon Dec 07 2026
+Last updated: Wed Dec 16 2026
 
 Overview
 
 Grand Rapids MI PD uses Flock Safety technology to capture objective evidence without compromising on individual privacy. Grand Rapids MI PD utilizes retroactive searches to solve crimes after they've occurred. Additionally, Grand Rapids MI PD utilizes real time alerting of hotlist vehicles to capture wanted criminals. In an effort to ensure proper usage they have made the below policies and usage statistics available to the public.
 
 Community Impact
-117
+121
 MICHIGAN SUCCESS STORIES IN THE NEWS
 Featured Success Stories
 
@@ -41,6 +41,30 @@ On August 11, 2026, Grand Rapids officers and detectives were attempting to loca
 
 A coordinated patrol response was developed, including plans to deploy tire-deflation devices if appropriate. After the suspect exited the highway, officers successfully deployed the tire-deflation device on the vehicle. The suspect was pursued and ultimately taken into custody. The use of Flock technology provided officers with critical information that allowed them to develop a coordinated apprehension plan, successfully take a violent offender into custody, and minimize the potential danger to the citizens and officers of Grand Rapids.
 In the Michigan News
+WEST BLOOMFIELD, MI
+11/24/2026
+
+FIREARMS VIOLATION
+
+Flock LPR Helps Identify Two Suspects After Gunfire in West Bloomfield
+LPR
+Read full story
+CHESTERFIELD TOWNSHIP, MI
+11/14/2026
+
+ARMED ROBBERY
+
+Flock Camera Helps Locate Vape Shop Robbery Suspect in Chesterfield, MI
+LPR
+Read full story
+FENTON, MI
+10/30/2026
+
+MISSING PERSON
+
+Flock Camera Captures Vehicle of Missing Fenton Woman Later Found Safe
+LPR
+Read full story
 NEW BALTIMORE, MI
 10/28/2026
 
@@ -57,30 +81,6 @@ VANDALISM / PROPERTY CRIME
 Flock Camera Helps Identify Pellet Gun Vandalism Suspects in Macomb County
 LPR
 Read full story
-FRASER, MI
-10/26/2026
-
-VEHICLE PURSUIT
-
-Flock LPR Hit Leads to Pursuit and Arrest of Fleeing Suspect in Fraser, MI
-LPR
-Read full story
-PONTIAC, MI
-10/18/2026
-
-ASSAULT / AGGRAVATED ASSAULT
-
-Flock Cameras Help Oakland County Deputies Find Shooting Suspect
-LPR
-Read full story
-INKSTER, MI
-10/14/2026
-
-AMBER ALERT / CHILD ENDANGERMENT
-
-Flock LPR Helps Locate Two Missing Boys After Multi-State Search From Inkster
-LPR
-Read full story
 See more solved stories
 Data & Usage Summary
 
@@ -94,25 +94,25 @@ Total Cameras
 
 Number of LPR and other cameras.
 
-29
+30
 
 LPR Cameras
 
 Number of LPR cameras only.
 
-29
+30
 
 Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-456,834
+690,096
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
 Total user search sessions over the last 30 days.
 
-649
+725
 
 Hotlists Alerted On
 
@@ -124,15 +124,15 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-5,369
+4,736
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Obstructing the Police (Fleeing/Eluding)
-Assault/Battery Offenses (Domestic)
-Drugs/Narcotics
+Weapons Offense (Guns/Shots Fired)
 Wanted Person (Arrest Warrant/Fugitive)
+Drugs/Narcotics
+Obstructing the Police (Fleeing/Eluding)
 Motor Vehicle Theft/Stolen
 
 Sharing Network Data With
@@ -1143,6 +1143,7 @@ Niagara Frontier Transit Authority (NFTA) PD
 Niceville FL PD
 Nicholasville KY PD
 NICTD - IN PD
+Niles MI PD
 Noble County OH SO
 Noblesville IN PD
 Norfolk Southern RR IL PD
@@ -1186,7 +1187,6 @@ Oceana County MI SO
 Oconomowoc WI PD
 Ogle County IL SO
 Oglesby IL PD
-OH - Blanchester PD
 OH - Bridgeport PD
 OH - Butler County SO
 OH - Chillicothe PD
@@ -1595,7 +1595,6 @@ Van Wert OH PD
 Vandalia IL PD
 Vandalia OH PD
 Vanderburgh County IN SO
-Vermillion County IN SO
 Vernon County WI SO
 Vernon Hills IL PD
 Vernon Parish LA SO
@@ -2307,6 +2306,7 @@ Lebanon IN PD
 Lebanon TN PD
 Lee County GA SO
 Lee County IL SO
+Lee County SC SO
 Leesburg GA PD
 Lenawee County MI SO
 Lenoir City TN PD
@@ -2417,7 +2417,6 @@ Missouri Department of Public Safety
 Mitchell County NC SO
 Mogadore OH PD
 Moncks Corner SC PD
-Monmouth IL PD
 Monon IN PD
 Monroe County GA SO
 Monroe County MI SO
@@ -2464,7 +2463,6 @@ New Baden IL PD
 New Baltimore MI PD
 New Castle IN PD
 New Chicago IN PD
-New London OH PD
 New Paris OH PD
 Newark OH PD
 Newberry County SC SO
@@ -2488,6 +2486,7 @@ Norton Shores MI PD
 Norwood OH PD
 Nottawaseppi Huron Band of the Potawatomi Tribal Police MI
 Novi MI PD
+Oak Creek WI PD
 Oak Lawn IL PD
 Oak Park MI Dept of Public Safety
 Oak Ridge TN PD
@@ -2624,7 +2623,6 @@ Roseville MI PD
 Ross Township PA PD
 Rossford OH PD
 Roswell GA PD
-Rowan County NC SO
 Royal Oak MI PD
 Rutherford County NC SO
 Rutledge TN PD

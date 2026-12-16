@@ -6,7 +6,7 @@ Visit Flock
 Kentwood MI PD
 Transparency Portal
 
-Last updated: Tue Dec 15 2026
+Last updated: Wed Dec 16 2026
 
 Overview
 
@@ -73,13 +73,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-899,295
+904,584
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-454
+456
 
 Hotlists Alerted On
 
@@ -91,13 +91,13 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,403
+4,361
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Motor Vehicle Theft/Stolen
 Drugs/Narcotics
+Motor Vehicle Theft/Stolen
 Weapons Offense (Guns/Shots Fired)
 Larceny/Theft Offenses
 Assault/Battery Offenses

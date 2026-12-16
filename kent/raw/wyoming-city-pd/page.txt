@@ -6,14 +6,14 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Sun Dec 06 2026
+Last updated: Tue Dec 15 2026
 
 Overview
 
 Wyoming PD uses Flock Safety Automated License Plate Reader (ALPR) technology to capture objective evidence without compromising individual privacy. Wyoming PD uses retroactive searches to solve crimes after they occur or locate missing persons. Additionally, Wyoming PD utilizes real-time alerting of hotlist vehicles to capture wanted criminals. To ensure proper use and guardrails are in place, they have made the policies and usage statistics below available to the public.
 
 Community Impact
-117
+121
 MICHIGAN SUCCESS STORIES IN THE NEWS
 Featured Success Stories
 
@@ -38,6 +38,30 @@ In addition to recovering stolen vehicles and license plates and arresting wante
 • Auto Theft Reduction: FLOCK cameras have significantly improved the recovery of stolen vehicles and identification of suspects. Motor vehicle theft is down 60% compared to five years ago, prior to ALPR implementation. Additionally, 23% of vehicles stolen in Wyoming have been recovered due to the ALPR system.
 
 In the Michigan News
+WEST BLOOMFIELD, MI
+11/24/2026
+
+FIREARMS VIOLATION
+
+Flock LPR Helps Identify Two Suspects After Gunfire in West Bloomfield
+LPR
+Read full story
+CHESTERFIELD TOWNSHIP, MI
+11/14/2026
+
+ARMED ROBBERY
+
+Flock Camera Helps Locate Vape Shop Robbery Suspect in Chesterfield, MI
+LPR
+Read full story
+FENTON, MI
+10/30/2026
+
+MISSING PERSON
+
+Flock Camera Captures Vehicle of Missing Fenton Woman Later Found Safe
+LPR
+Read full story
 NEW BALTIMORE, MI
 10/28/2026
 
@@ -52,30 +76,6 @@ CHESTERFIELD TOWNSHIP, MI
 VANDALISM / PROPERTY CRIME
 
 Flock Camera Helps Identify Pellet Gun Vandalism Suspects in Macomb County
-LPR
-Read full story
-FRASER, MI
-10/26/2026
-
-VEHICLE PURSUIT
-
-Flock LPR Hit Leads to Pursuit and Arrest of Fleeing Suspect in Fraser, MI
-LPR
-Read full story
-PONTIAC, MI
-10/18/2026
-
-ASSAULT / AGGRAVATED ASSAULT
-
-Flock Cameras Help Oakland County Deputies Find Shooting Suspect
-LPR
-Read full story
-INKSTER, MI
-10/14/2026
-
-AMBER ALERT / CHILD ENDANGERMENT
-
-Flock LPR Helps Locate Two Missing Boys After Multi-State Search From Inkster
 LPR
 Read full story
 See more solved stories
@@ -97,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-528,566
+1,049,189
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-363
+324
 
 Hotlists Alerted On
 
@@ -115,15 +115,15 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-6,650
+6,339
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Hit and Run/Car Accident
 Missing/Endangered Person/Runaway
-Weapons Offense (Guns/Shots Fired)
 Obstructing the Police (Fleeing/Eluding)
+Weapons Offense (Guns/Shots Fired)
 Motor Vehicle Theft/Stolen
 
 Sharing Network Data With
@@ -152,7 +152,6 @@ Adams WI PD
 Addison IL PD
 Adrian MI PD
 Akron OH PD
-Alabama Department of Corrections
 Albion MI DPS
 Alcoa TN PD
 Alexandria IN PD
@@ -282,7 +281,6 @@ Brown County IL SO
 Brown Deer WI PD
 Brownsburg IN PD
 Brownstown Twp PD MI
-Brunswick County NC SO
 Brunswick OH PD
 Bryan OH PD
 Buffalo County WI SO
@@ -428,7 +426,6 @@ Cottage Grove WI PD
 Cottleville MO PD
 Country Club Hills IL PD
 Covert Township PD MI
-Covington GA PD
 Crainville IL PD
 Cranberry Township PA PD
 Crawford County IL SO
@@ -579,7 +576,6 @@ Forest Park OH PD
 Forest Preserve District Will County PD (IL)
 Forrest County MS SO
 Fort Loramie OH PD
-Fort Pierce FL PD
 Fort Worth TX PD
 Fox Lake IL PD
 Fox Valley IL Parks District
@@ -626,7 +622,6 @@ Genoa City WI PD
 Genoa Township OH PD
 Gentry County MO SO
 Georgetown IL PD
-Georgetown IN PD
 Georgetown KY PD
 Georgia Dept. of Corrections Intelligence Unit (GA)
 Germantown TN PD
@@ -781,8 +776,6 @@ Indian Hill OH PD
 Indian Hills KY PD
 Indiana Department of Corrections
 Indiana Department of Natural Resources
-Indiana State Police IN PD
-Indianapolis Metro PD IN
 Ingalls IN PD
 Inkster MI PD
 Inverness IL PD
@@ -821,11 +814,9 @@ Johnson County TX SO
 Johnston City IL PD
 Johnston IA PD
 Johnstown PA PD
-Joliet IL PD
 Joliet Junior College IL PD
 Jonesboro AR PD
 Jonesborough PD TN
-Joplin MO PD
 Juab County UT SO
 Junction City KS PD
 Justice IL PD
@@ -844,7 +835,6 @@ Kendall County IL SO
 Kendall County TX SO
 Kendallville IN PD
 Kenmore Village NY PD
-Kenosha County WI SO
 Kent County MI SO
 Kenton County KY SO
 Kentwood MI PD
@@ -859,7 +849,6 @@ Kline Township PA PD
 Knox County IL SO
 Knox County IN SO
 Knox County TN SO
-Kokomo IN PD
 KS - Meade County SO
 KY - Kentucky State Police
 La Follette TN PD
@@ -933,7 +922,6 @@ Lincolnshire IL PD
 Lisle IL PD
 Lithopolis OH PD
 Little Falls MN PD
-Little Rock AR PD
 Livingston County IL SO
 Livingston County MI SO
 Lockland OH PD
@@ -958,7 +946,6 @@ Lowell MI PD
 Lowndes County GA SO
 Lubbock County TX SO
 Lucas County OH SO
-Lufkin TX PD
 Luray VA PD
 Luzerne County PA DA's Office
 Lyons IL PD
@@ -1025,7 +1012,6 @@ Melrose MA PD
 Melrose Park IL PD
 Melvindale MI PD
 Menard County IL SO
-Menasha WI PD
 Mendota IL PD
 Menominee County SO MI
 Menominee Tribal WI PD
@@ -1062,7 +1048,6 @@ Millcreek Twp PA PD
 Millvale PA PD
 Milton GA PD
 Milton IN PD
-Milwaukee WI PD
 Miner MO PD
 Mineral Area Drug Task Force MO
 Minster OH PD
@@ -1159,7 +1144,6 @@ Newton IA PD
 Newtown OH PD
 Niagara Falls City NY PD
 Niagara Frontier Transit Authority (NFTA) PD
-Niceville FL PD
 Nicholasville KY PD
 NICTD - IN PD
 Niles MI PD
@@ -1207,7 +1191,6 @@ Oceana County MI SO
 Oconomowoc WI PD
 Ogle County IL SO
 Oglesby IL PD
-OH - Blanchester PD
 OH - Bridgeport PD
 OH - Butler County SO
 OH - Chillicothe PD
@@ -1304,7 +1287,6 @@ Pierce Township OH PD
 Pike County IL SO
 Pine County MN SO
 Pine Hill AL PD
-Pinellas County FL SO
 Pinellas Park FL PD
 Pitt County NC SO
 Pittsboro IN PD
@@ -1331,7 +1313,6 @@ Posen IL PD
 Posey County IN SO
 Pottawattamie County IA SO
 Powell OH PD
-Prairie Grove IL PD
 Pratt County KS SO
 Prescott AZ PD
 Prince William County VA PD
@@ -1356,7 +1337,6 @@ Reading OH PD
 Redford Twp MI PD
 Regional Vehicle Burglary Suppression Taskforce TX
 Richfield OH PD
-Richland County SC SO
 Richland County WI SO
 Richland Township (Cambria County) PA PD
 Richland Village MI PD
@@ -1385,7 +1365,6 @@ Rock Island County IL SO
 Rock Island IL PD
 Rockdale IL PD
 Rockford Dept of Public Safety MI
-Rockford IL PD
 Rockingham County VA SO
 Rockmart GA PD
 Rockport IN PD
@@ -1420,7 +1399,6 @@ Saint Francis WI PD
 Salem IL PD
 Salem OH PD
 Salina KS PD
-Saline County IL SO
 San Diego County District Attorney
 Sandusky County SO OH
 Sandusky OH PD
@@ -1428,7 +1406,6 @@ Sangamon County IL SO
 Santa Claus IN PD
 Santa Rosa County FL SO
 Sarasota County FL SO
-Sarasota FL PD
 Sarpy County NE SO
 Sauk County WI SO
 Sauk Village IL PD
@@ -1451,7 +1428,6 @@ Sevier County TN SO
 Sevierville TN PD
 Seward County NE SO
 Seymour IN PD
-Sharonville OH PD
 Shawano WI PD
 Sheboygan WI PD
 Shelby County AL SO
@@ -1627,7 +1603,6 @@ Van Wert OH PD
 Vandalia IL PD
 Vandalia OH PD
 Vanderburgh County IN SO
-Vermillion County IN SO
 Vernon County WI SO
 Vernon Hills IL PD
 Vernon Parish LA SO
@@ -1685,7 +1660,6 @@ Waterford Township MI PD
 Waterville OH PD
 Wauconda IL PD
 Waukee IA PD
-Waukegan IL PD
 Waukesha County WI SO
 Waukesha WI PD
 Waupaca County WI SO
@@ -1702,8 +1676,6 @@ Wells County IN SO
 Wentzville MO PD
 West Bend WI PD
 West Bloomfield Twp MI PD
-West Chester OH PD
-West Chicago IL PD
 West City IL PD
 West Des Moines IA PD
 West Hazleton PA PD
@@ -1755,7 +1727,6 @@ Wilton Manors FL PD
 Winchester IN PD
 Windsor CO PD
 Windsor- IL- PD
-Winnebago County IL SO
 Wintersville OH PD
 Winterville NC PD
 Wisconsin State Capitol Police (WI)
@@ -2025,7 +1996,6 @@ Indian Hill OH PD
 Indiana State Police IN PD
 Indianapolis International Airport IN PD
 Ingalls IN PD
-Inkster MI PD
 Ironwood PSD MI
 Iroquois IL SO
 Itasca IL PD
@@ -2168,6 +2138,7 @@ Norton Shores MI PD
 Norwood OH PD
 Nottawaseppi Huron Band of the Potawatomi Tribal Police MI
 Novi MI PD
+Oak Creek WI PD
 Oak Lawn IL PD
 Oak Park MI Dept of Public Safety
 Oak Ridge TN PD
