@@ -5,7 +5,7 @@ Visit Flock
 Inkster MI PD
 Transparency Portal
 
-Last updated: Mon Dec 07 2026
+Last updated: Wed Dec 16 2026
 
 Overview
 
@@ -18,7 +18,7 @@ To promote transparency, accountability, and responsible use, the Inkster Police
 Community Impact
 80
 CASES RESOLVED
-117
+121
 MICHIGAN SUCCESS STORIES IN THE NEWS
 Featured Success Stories
 
@@ -55,13 +55,13 @@ Total Cameras - 5
 
 Number of LPR and other cameras.
 
-43
+44
 
 LPR Cameras - 20
 
 Number of LPR cameras only.
 
-14
+15
 
 LPR data collected by the Inkster Police Department will be retained for 30 days unless associated with an active criminal investigation, active criminal case, or missing-person investigation.
 
@@ -73,7 +73,7 @@ Number of Searches
 
 Total user search sessions over the last 30 days.
 
-40
+38
 
 Hotlists Alerted On
 
@@ -85,16 +85,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-615
+541
 Missing Persons, Auto Theft, Accidents- Leaving the Scene.
 
 Offense Types used for LPR searches in the last 30 days.
 
 Weapons Offense (Guns/Shots Fired)
 Assault/Battery Offenses
-Larceny/Theft Offenses
+Assault/Battery Offenses (Domestic)
 Hit and Run/Car Accident
-Stalking
+Larceny/Theft Offenses
 
 Sharing Network Data With
 
@@ -103,7 +103,6 @@ Organizations granted access to Inkster MI PD data.
 Adrian MI PD
 Albion MI DPS
 Allegan County SO MI
-Armada MI PD
 Auburn Hills MI PD
 Battle Creek MI PD
 Birmingham MI PD
@@ -114,21 +113,17 @@ Chesterfield Twp MI PD
 Clawson MI PD
 Clayton Township PD MI
 Clinton Township MI PD
-Clio MI PD
 Davison Township MI PD
 Dearborn Heights MI PD
 Dearborn MI PD
 Eastpointe MI PD
 Farmington Hills MI PD
-Farmington MI DPS
 Flat Rock MI PD
 Flint Township MI PD
-Flushing City MI PD
 Garden City MI PD
 Genesee County MI SO
 Grand Blanc Twp MI PD
 Grand Rapids MI PD
-Grand Traverse County MI SO
 Hamtramck MI PD
 Hazel Park MI PD
 Highland Park MI PD
@@ -146,21 +141,13 @@ Lincoln Park MI PD
 Macomb County MI SO
 Madison Heights MI PD
 Melvindale MI PD
-Metamora Township MI PD
-Metro Police Authority of Genesee County MI
-Michigan Department of Natural Resources
 Michigan State Police
 Monroe County MI SO
 Monroe MI PD
 Mount Morris Township PD MI
-Muskegon MI PD
-Muskegon Township MI PD (Muskegon County)
-New Baltimore MI PD
 Northville Twp MI PD
-Nottawaseppi Huron Band of the Potawatomi Tribal Police MI
 Novi MI PD
 Oakland County MI SO
-Ottawa County MI SO
 Pittsfield Twp MI PD
 Plymouth MI PD
 Port Huron MI PD
@@ -172,14 +159,9 @@ Royal Oak MI PD
 Saginaw MI PD
 Shelby Township MI PD
 Southfield MI PD
-Spring Arbor MI PD
-Springport Twp MI PD
-St. Clair County MI SO
-St. Joseph Department of Public Safety MI
 Sterling Heights MI PD
 Sumpter Twp MI PD
 Taylor MI PD
-Three Rivers MI PD
 Traverse City MI PD
 Trenton PD MI
 Troy MI PD
@@ -187,20 +169,15 @@ University of Michigan Ann Arbor Campus MI PD
 Utica MI PD
 Van Buren MI PD
 Village of Dundee MI PD
-Walker MI PD
 Walled Lake MI PD
 Warren MI PD
 Waterford Township MI PD
 Wayne County Airport Authority MI
 West Bloomfield Twp MI PD
-Western Michigan University MI PD
 Westland MI PD
 White Lake Twp MI PD
-Whitehall MI PD
 Wixom MI PD
-Wolverine Lake MI PD
 Wyandotte MI PD
-Wyoming MI PD
 
 Receiving Network Data From
 
@@ -445,7 +422,6 @@ Utica MI PD
 Van Buren MI PD
 Vandalia OH PD
 Vernon County WI SO
-Villa Park IL PD
 Village of Dundee MI PD
 Walker MI PD
 Walled Lake MI PD
