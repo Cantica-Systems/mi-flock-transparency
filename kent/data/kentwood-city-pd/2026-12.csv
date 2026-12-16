@@ -1,0 +1,216 @@
+id,userId,searchDate,networkCount,offenseType
+808ac323-f42a-4753-9f66-52c9f772566b,***,2026-12-01T04:48:34.014Z,439,Traffic Infraction
+3430dc7d-9285-473a-a4c5-4046ff4b45e9,***,2026-12-01T07:49:43.904Z,483,Larceny/Theft Offenses
+b660555b-8d12-4dd5-97d0-21a7730749a8,***,2026-12-01T08:01:49.752Z,483,Larceny/Theft Offenses
+d94f151f-ff42-40f3-a6e7-686a6b1660e0,***,2026-12-01T09:15:15.687Z,438,Traffic Infraction
+12792b29-5ad8-4902-a992-e35f3642c173,***,2026-12-01T12:00:12.117Z,477,Drugs/Narcotics
+76ecf3da-f3f6-4f84-b5f3-07b130971d48,***,2026-12-01T13:23:04.075Z,1,Weapons Offense (Guns/Shots Fired)
+750f0383-9239-4cbd-86c4-e2f20dcbbb59,***,2026-12-01T15:41:27.182Z,15,Assault/Battery Offenses
+ecd54559-6f0c-4ca5-9e07-ca12f4ad6cd5,***,2026-12-01T16:01:32.812Z,267,Motor Vehicle Theft/Stolen
+2d2a6131-4017-4b72-8ef7-3dbb03eeb38b,***,2026-12-01T19:21:18.924Z,267,Motor Vehicle Theft/Stolen
+c17d9097-9e23-4c73-a1f7-0918ec8807f0,***,2026-12-01T21:02:20.513Z,476,Drugs/Narcotics
+eacb70e1-d2c6-49b9-9850-a8f75dbfb98c,***,2026-12-01T21:07:11.435Z,266,Motor Vehicle Theft/Stolen
+c8f9bdb0-e6e1-4a9f-b4bc-1b6e9632612e,***,2026-12-02T00:39:43.782Z,477,Assault/Battery Offenses (Domestic)
+ad0a2b2c-ddb3-48b3-8bbb-4860b599a2cd,***,2026-12-02T06:36:21.011Z,479,Motor Vehicle Theft/Stolen
+d993bcf6-ef27-43aa-93e6-c07e4c96fd4f,***,2026-12-02T07:38:07.995Z,479,Motor Vehicle Theft/Stolen
+e573b052-dffb-4f94-b17b-08f65ba6c35a,***,2026-12-02T11:59:51.446Z,5157,Motor Vehicle Theft/Stolen
+3532ab44-1052-47a5-88a5-0aa5ab8c2774,***,2026-12-02T12:00:29.760Z,5157,Motor Vehicle Theft/Stolen
+ff233d0c-c851-42c1-b241-db5194dd5d09,***,2026-12-02T12:21:15.558Z,11,Assault/Battery Offenses
+de4213c2-d36a-4d63-8687-873ee024fa55,***,2026-12-02T12:41:49.661Z,1,Motor Vehicle Theft/Stolen
+724affbf-8c1a-417b-92f2-b2869d0e6cee,***,2026-12-02T13:18:43.217Z,2,Motor Vehicle Theft/Stolen
+5d1ff57a-25b8-4737-b74e-b070304c91f7,***,2026-12-02T14:18:33.085Z,481,Drugs/Narcotics
+f0cb8468-86b0-4205-9d15-2c0970ef2c38,***,2026-12-02T14:27:20.187Z,1,Traffic Infraction
+a46d138e-a961-48c0-b6fb-f0874d436e2a,***,2026-12-02T17:02:34.403Z,476,Drugs/Narcotics
+ced7c325-32b8-4ec3-b856-3f1d25995814,***,2026-12-02T17:24:22.602Z,5098,Welfare Check
+95567b7f-2001-46bd-a2d2-b89436df63f5,***,2026-12-02T18:50:24.157Z,476,Drugs/Narcotics
+c6fcef4e-f2a9-4cb2-979b-0b5ad481bf98,***,2026-12-02T19:24:36.338Z,13,Weapons Offense (Guns/Shots Fired)
+7c6f888f-dadd-4684-b2c8-df2244fc41a5,***,2026-12-02T20:07:42.868Z,264,Larceny/Theft Offenses
+3a03c29b-bca6-43f9-aa48-52590a60fe64,***,2026-12-02T20:21:57.549Z,2,Drugs/Narcotics
+bef97017-698b-4782-a324-398928a82c1b,***,2026-12-02T20:54:10.349Z,476,Drugs/Narcotics
+8c08ade3-546d-4959-bce3-e5b1c44fe17b,***,2026-12-02T21:25:45.189Z,476,Drugs/Narcotics
+b54e21a8-87fa-495e-a8c4-06ac2e0363e3,***,2026-12-03T01:05:44.116Z,479,Motor Vehicle Theft/Stolen
+5c5df478-9139-4a2a-8513-b03e6f3e6d53,***,2026-12-03T01:22:31.027Z,484,Motor Vehicle Theft/Stolen
+f7797e40-10b8-45f1-bba6-fe7046cd3892,***,2026-12-03T01:47:55.063Z,479,Motor Vehicle Theft/Stolen
+ac4ed44e-90b8-48b7-b45c-bfa0a6bd7152,***,2026-12-03T08:32:25.401Z,476,Assault/Battery Offenses
+b4a20302-53c5-4bf9-bbf8-43d8cfdb3464,***,2026-12-03T09:59:08.006Z,8,Juvenile Delinquency
+2cef2b41-018f-472c-8d42-e38fbe125f24,***,2026-12-03T11:44:35.764Z,5158,Motor Vehicle Theft/Stolen
+1c765785-79d5-4c40-b457-70ec67830885,***,2026-12-03T11:48:19.726Z,1,Motor Vehicle Theft/Stolen
+9349d234-a8fe-47db-a587-9890e1f2a270,***,2026-12-03T12:33:41.668Z,476,Drugs/Narcotics
+cbc2f88b-5660-4759-832c-ba1207fa2966,***,2026-12-03T12:39:01.506Z,476,Drugs/Narcotics
+114f2957-6791-41b2-91e5-033785afcfb1,***,2026-12-03T12:57:13.806Z,266,Missing/Endangered Person/Runaway
+3aabf091-07c3-457e-bfc4-aafb7d3b3641,***,2026-12-03T13:03:01.771Z,476,Drugs/Narcotics
+32a0ee49-d444-41d2-86db-992b30b407ad,***,2026-12-03T13:28:46.146Z,476,Drugs/Narcotics
+79bf941e-86eb-4e5f-aed2-0a295efec9b1,***,2026-12-03T14:05:29.066Z,2,Larceny/Theft Offenses
+f3a9364b-0eaa-4208-bd91-f0b38297af14,***,2026-12-03T15:02:12.475Z,2,Larceny/Theft Offenses
+fb9eff79-7fcb-49a5-bba9-cdaeb35259b3,***,2026-12-03T15:10:39.890Z,1,Destruction/Damage/Vandalism of Property
+90de3e83-cccc-44e6-8886-e20d9ea8d077,***,2026-12-03T15:45:38.782Z,5158,Wanted Person (Arrest Warrant/Fugitive)
+e59a76f0-389c-4dc3-9abf-fc87e164c21a,***,2026-12-03T16:04:10.419Z,1,Larceny/Theft Offenses
+37c67517-f9e8-4a17-9aa9-585292283cd4,***,2026-12-03T17:39:49.036Z,1,Wanted Person (Arrest Warrant/Fugitive)
+e376d537-bedd-46da-b6ae-c6c439e06848,***,2026-12-03T19:57:41.238Z,266,Financial Crime (Embezzlement/Fraud)
+a54d6b31-42d9-4f31-bf85-ba34f5a4b433,***,2026-12-03T20:23:44.394Z,1,Weapons Offense (Guns/Shots Fired)
+ada10f71-b425-49bf-9e4c-828788782aab,***,2026-12-03T20:44:41.967Z,1,Larceny/Theft Offenses
+ab6c6003-cc5f-4f61-b457-4730fe8f74f4,***,2026-12-03T21:29:55.877Z,4,Larceny/Theft Offenses
+0b87eef7-f6bb-4322-a005-4d5239134e98,***,2026-12-04T03:19:26.310Z,479,Burglary/Breaking & Entering
+fa821f18-1419-44c7-8a8e-63278a20287f,***,2026-12-04T12:03:59.886Z,476,Drugs/Narcotics
+713a965d-3ae2-4af2-a9f9-1f062651ecfd,***,2026-12-04T12:08:59.901Z,476,Drugs/Narcotics
+b3213937-b115-4a84-bcda-faf30ad38263,***,2026-12-04T12:23:04.973Z,3,Larceny/Theft Offenses
+349c7f05-66d8-4f4a-85a2-38b928b65476,***,2026-12-04T12:55:26.720Z,1,Stolen Property Offenses
+fb56cf4a-1bd8-4205-a295-689b146ee5d7,***,2026-12-04T12:56:07.501Z,266,Motor Vehicle Theft/Stolen
+ef230f68-5b53-442b-b83c-5174da5576bb,***,2026-12-04T12:57:46.465Z,484,Motor Vehicle Theft/Stolen
+cb17b15e-5cc4-45e2-8005-95f77c79aac6,***,2026-12-04T12:58:34.277Z,266,Stolen Property Offenses
+63fe1e7c-a429-422e-8583-eb5ec25f554f,***,2026-12-04T13:00:28.305Z,1,Larceny/Theft Offenses
+4a15e169-a526-4499-a31c-a27d6a9eb606,***,2026-12-04T13:07:14.763Z,266,Stolen Property Offenses
+8352e02d-d5d5-4ba2-a2d5-a9ee51b712d2,***,2026-12-04T13:53:54.527Z,1,Drugs/Narcotics
+692cd4ce-8a8a-4f75-84f0-521178d3022b,***,2026-12-04T14:09:37.043Z,484,Motor Vehicle Theft/Stolen
+7a2f3bc6-6169-4521-a129-4432ae703616,***,2026-12-04T15:00:38.928Z,1,Drugs/Narcotics
+057dd405-7306-46ea-93bd-6d3c8673f1cd,***,2026-12-04T16:21:45.571Z,1,Drugs/Narcotics
+273b9076-5700-46a0-9d03-731f3237990e,***,2026-12-04T16:30:58.017Z,481,Drugs/Narcotics
+1468e828-c304-4296-a7cd-5a79386dae91,***,2026-12-04T16:38:32.512Z,484,Motor Vehicle Theft/Stolen
+b9045f1b-52b1-4419-97e0-86110cd98396,***,2026-12-04T17:23:36.633Z,266,Motor Vehicle Theft/Stolen
+33b15f0e-aca7-45dd-92a3-0bece6d6d49d,***,2026-12-04T18:46:42.614Z,476,Drugs/Narcotics
+b38c08ad-4d33-4217-a443-1d78fc1cb8d2,***,2026-12-04T18:50:05.607Z,1,Assault/Battery Offenses
+9b20b99f-d49d-4d77-a0e3-1817907ff8a5,***,2026-12-04T19:35:29.253Z,3,Assault/Battery Offenses
+37c0f549-b1f9-4476-9d54-49dce3f0c2a3,***,2026-12-04T19:36:06.431Z,1,Assault/Battery Offenses
+01eb8d68-c651-45f2-a983-c58f3e93c27b,***,2026-12-04T20:21:50.622Z,476,Financial Crime (Embezzlement/Fraud)
+d67fe513-8290-4c11-aa09-e8d3ad3abb95,***,2026-12-04T20:57:57.040Z,476,Drugs/Narcotics
+18a1b9fc-749c-4c1d-a971-4742d894d1fe,***,2026-12-05T00:25:01.335Z,479,Motor Vehicle Theft/Stolen
+194c66c4-e6b5-431f-9f75-a215eef77376,***,2026-12-05T16:41:11.296Z,266,Obstructing the Police (Fleeing/Eluding)
+ea1a10b3-21a3-4aea-b888-430f2ba7b984,***,2026-12-05T16:42:11.150Z,483,Obstructing the Police (Fleeing/Eluding)
+cb3e8a89-4d85-4cd1-ae3f-bdc5103db998,***,2026-12-05T17:06:58.665Z,483,Obstructing the Police (Fleeing/Eluding)
+0fd21195-23f0-4413-8791-1225df4bcdfc,***,2026-12-05T17:58:15.400Z,266,Obstructing the Police (Fleeing/Eluding)
+0ba0bb99-dc05-4681-a69a-47cf4e68cd3b,***,2026-12-05T18:14:43.514Z,266,Obstructing the Police (Fleeing/Eluding)
+fd9156f4-d25c-4fda-b43b-47928877d22a,***,2026-12-05T18:25:42.423Z,483,Obstructing the Police (Fleeing/Eluding)
+516ff3c1-b510-4827-b894-05772f8689b0,***,2026-12-05T19:16:08.477Z,478,Obstructing the Police (Fleeing/Eluding)
+3cd49029-2d34-4664-9218-094e1ad39590,***,2026-12-05T19:28:08.171Z,1,Drugs/Narcotics
+9083f1e4-ee3d-40ca-a771-f1244378f1e4,***,2026-12-05T21:25:35.258Z,478,Obstructing the Police (Fleeing/Eluding)
+037855bb-b8ee-44a2-b38c-ef8277972e66,***,2026-12-05T23:08:33.178Z,1,Hit and Run/Car Accident
+e8b77393-f23c-4b61-9519-7356ae1aa3a9,***,2026-12-05T23:25:33.062Z,477,Assault/Battery Offenses
+96c80397-0d35-495d-8a64-acaef37f4565,***,2026-12-05T23:25:41.087Z,477,Assault/Battery Offenses
+1d1af120-d948-4f67-80d2-ecc9df27ae88,***,2026-12-05T23:26:59.766Z,1,Assault/Battery Offenses
+8b54b1b5-6745-4e5f-b68a-be427b3a2b87,***,2026-12-05T23:43:27.520Z,1,Obstructing the Police (Fleeing/Eluding)
+dc5e04d7-3c37-4f0c-9dcd-32ec29bfa5a3,***,2026-12-06T00:19:24.445Z,1,Obstructing the Police (Fleeing/Eluding)
+ddc72046-2ccf-4ea6-9f23-b2e10a0c7602,***,2026-12-06T01:56:06.247Z,3,Hit and Run/Car Accident
+1ba8dc45-c168-46e6-93c7-ef9883fd6c8d,***,2026-12-06T03:49:14.315Z,478,Obstructing the Police (Fleeing/Eluding)
+0456963e-e8d9-4272-8240-972bf5a8b2dd,***,2026-12-06T05:30:07.446Z,5143,Assault/Battery Offenses
+aba8326a-1547-4ecf-8a47-8587596a0ac3,***,2026-12-06T06:54:23.584Z,1,Assault/Battery Offenses
+ed76c9fd-767c-4c1d-8c82-e43aa761f4ea,***,2026-12-06T07:18:53.376Z,1,Obstructing the Police (Fleeing/Eluding)
+5236c7d8-48ce-42d5-a5cd-870acfbf70ef,***,2026-12-06T13:18:18.920Z,5137,Obstructing the Police (Fleeing/Eluding)
+de4b9b22-5f48-4ff5-bed9-5a52099c0636,***,2026-12-06T18:39:19.485Z,479,Motor Vehicle Theft/Stolen
+b330bfd3-7df2-4573-9bc2-213db1fe33f6,***,2026-12-06T20:04:41.507Z,479,Motor Vehicle Theft/Stolen
+30cb068b-8b8a-41af-8fcf-1dc3eaf21e2c,***,2026-12-06T20:09:53.773Z,266,Motor Vehicle Theft/Stolen
+b38c6632-84aa-47b3-8040-87f2d7ece41d,***,2026-12-07T00:29:00.971Z,1,Traffic Infraction
+543ce7e8-3aec-4f48-b14d-24fff25672a9,***,2026-12-07T01:20:13.472Z,477,Assault/Battery Offenses (Domestic)
+277a5c8a-0554-4017-bbe9-219f029bd6d3,***,2026-12-07T01:56:33.480Z,19,Assault/Battery Offenses
+c0165503-ec0f-4f1e-b40e-1c21da565dfd,***,2026-12-07T02:02:59.620Z,5145,Assault/Battery Offenses
+7554ed54-3a98-4958-97cc-6693f4fc4151,***,2026-12-07T02:08:19.425Z,477,Assault/Battery Offenses (Domestic)
+7f4a42ab-7d31-4852-8f45-7dc8d325a793,***,2026-12-07T03:18:23.838Z,1,Assault/Battery Offenses
+4206e835-2f8d-47d3-b94c-375c9abb9da8,***,2026-12-07T03:45:35.721Z,1,Assault/Battery Offenses
+70de3223-1e9b-4f0b-8062-32c5b9cfe462,***,2026-12-07T11:22:26.361Z,478,Obstructing the Police (Fleeing/Eluding)
+54669016-20ba-4406-a20b-d0b1bbc4f2d3,***,2026-12-07T12:18:51.909Z,5158,Motor Vehicle Theft/Stolen
+d7a54063-fbe7-454b-89d4-b68ea1ffedd6,***,2026-12-07T12:21:15.405Z,5158,Wanted Person (Arrest Warrant/Fugitive)
+c094ae91-5121-4f25-9df1-5508b279509d,***,2026-12-07T12:22:41.172Z,5139,Obstructing the Police (Fleeing/Eluding)
+30fe07b3-e337-44c6-a20f-76f62ebcf9f7,***,2026-12-07T12:26:31.196Z,5158,Motor Vehicle Theft/Stolen
+4c2a5116-5389-490f-9615-07cc24f9fc34,***,2026-12-07T15:42:19.142Z,478,Weapons Offense (Guns/Shots Fired)
+46a13c85-a6e1-4f6d-b54c-abc039b6edc8,***,2026-12-07T15:54:46.568Z,5147,Hit and Run/Car Accident
+fc527f67-9d4e-46bb-a6ae-1fe10c8a19f3,***,2026-12-07T17:10:25.740Z,5155,Weapons Offense (Guns/Shots Fired)
+73d9a96d-569f-44b0-b68e-863097b20169,***,2026-12-07T17:18:09.416Z,12,Weapons Offense (Guns/Shots Fired)
+78ecad00-49fb-412e-bc0a-8d79790f85c0,***,2026-12-07T18:05:02.600Z,12,Weapons Offense (Guns/Shots Fired)
+619ca40a-0771-46cc-8c94-16ebab101178,***,2026-12-07T18:09:38.158Z,5155,Weapons Offense (Guns/Shots Fired)
+374cdec7-b8d9-40e2-a6d6-22cf5b9be5a0,***,2026-12-07T20:22:37.245Z,483,Obstructing the Police (Fleeing/Eluding)
+321edf7e-987e-400a-97f2-b266ee4ed5c6,***,2026-12-07T20:52:12.106Z,5159,Motor Vehicle Theft/Stolen
+dde52b28-ad4e-4a69-aefd-9078a2f5967c,***,2026-12-07T22:10:15.147Z,266,Financial Crime (Embezzlement/Fraud)
+8d2adcba-b68b-441b-b2d6-3a360126be69,***,2026-12-08T00:34:36.343Z,7,Destruction/Damage/Vandalism of Property
+0e048729-9f5b-46fe-967c-38620e591403,***,2026-12-08T03:29:05.697Z,483,Obstructing the Police (Fleeing/Eluding)
+9ee86ed2-ccfb-4b9a-a595-3cb2a166b694,***,2026-12-08T03:34:22.237Z,266,Obstructing the Police (Fleeing/Eluding)
+e5e90866-25bb-4133-a7c8-b62e3d2ca86b,***,2026-12-08T03:38:56.431Z,478,Obstructing the Police (Fleeing/Eluding)
+e3d51740-436b-456c-9437-fca99a6dfb3b,***,2026-12-08T03:42:25.321Z,1,Obstructing the Police (Fleeing/Eluding)
+95aa6e76-ba2f-43a8-84e9-ea3924fc5438,***,2026-12-08T04:17:29.947Z,483,Obstructing the Police (Fleeing/Eluding)
+d714faa8-3625-43bd-8157-3c2a9bb4c3b9,***,2026-12-08T04:19:00.504Z,478,Obstructing the Police (Fleeing/Eluding)
+01100cd8-84a9-4ab0-ae0b-b1f0413181f5,***,2026-12-08T06:11:35.010Z,7,Destruction/Damage/Vandalism of Property
+215ae5d4-86b4-4017-9cfe-b64d6e3c36c9,***,2026-12-08T06:19:50.423Z,1,Obstructing the Police (Fleeing/Eluding)
+5799fd24-ec0e-449a-ba06-fe317088b208,***,2026-12-08T12:40:18.677Z,4,Weapons Offense (Guns/Shots Fired)
+8f80fb2c-37ce-4ec6-88a4-9c461cc1d6b5,***,2026-12-08T13:10:35.845Z,1,Assault/Battery Offenses
+d0f403ed-b4c5-419b-a30e-0df29f1000f4,***,2026-12-08T13:11:38.866Z,5138,Obstructing the Police (Fleeing/Eluding)
+ed900cb4-ca90-4230-8caa-858a84359c56,***,2026-12-08T13:49:47.884Z,1,Motor Vehicle Theft/Stolen
+fcde5ef4-81f7-4413-a637-bb69f5548e7e,***,2026-12-08T17:04:32.029Z,4,Wanted Person (Arrest Warrant/Fugitive)
+436cc970-f24b-412e-b89f-1c1f02eb18a9,***,2026-12-08T18:16:20.183Z,5117,Wanted Person (Arrest Warrant/Fugitive)
+c2a9e51d-dfda-4dc8-a870-89ce20baaa3d,***,2026-12-08T19:05:44.423Z,483,Obstructing the Police (Fleeing/Eluding)
+4f4d1820-33d8-4443-a330-074fb0d20e91,***,2026-12-08T20:05:29.973Z,5116,Wanted Person (Arrest Warrant/Fugitive)
+8cc001a6-4965-4e6a-9a0a-ef3cd5647e56,***,2026-12-08T20:06:38.269Z,1,Larceny/Theft Offenses
+5c1052e6-bc65-43cf-b2f7-f97743874d1a,***,2026-12-08T20:20:09.049Z,5097,Obstructing the Police (Fleeing/Eluding)
+f7ba6ce4-c8e8-4215-85b5-0e9e96374961,***,2026-12-08T20:47:06.198Z,5100,Financial Crime (Embezzlement/Fraud)
+b372fc5a-725e-4d99-849d-211f79d8bb38,***,2026-12-08T21:01:25.422Z,8,Financial Crime (Embezzlement/Fraud)
+0b200aa8-96e7-4eca-bdbe-69dd20f3c7aa,***,2026-12-08T21:37:18.709Z,8,Larceny/Theft Offenses
+38a25ac3-9aba-4d87-83fd-68eaa8e89d4b,***,2026-12-09T00:58:14.456Z,476,Financial Crime (Embezzlement/Fraud)
+0b3259e1-1b13-4f25-b878-3a0ca528643c,***,2026-12-09T01:27:42.245Z,476,Financial Crime (Embezzlement/Fraud)
+7024c5f5-5159-4eeb-a84a-5d94e9dcf6ca,***,2026-12-09T01:33:24.636Z,476,Financial Crime (Embezzlement/Fraud)
+6bb6121b-fe6d-4de2-b90c-89bb76868a9d,***,2026-12-09T12:05:58.643Z,476,Drugs/Narcotics
+f885318c-22be-4926-8dad-94a9fae86dde,***,2026-12-09T13:24:04.266Z,1,Obstructing the Police (Fleeing/Eluding)
+48b20465-6692-413d-a3c9-654e51471a85,***,2026-12-09T13:45:02.932Z,476,Drugs/Narcotics
+d0d71cff-1344-45d1-9efe-26a54ae95c9e,***,2026-12-09T15:14:58.912Z,476,Drugs/Narcotics
+125198a5-411b-4fad-9290-3d295e5d6b4a,***,2026-12-09T18:13:26.109Z,481,Financial Crime (Embezzlement/Fraud)
+9c71a6d1-9faa-422f-858a-fab98dbf657e,***,2026-12-09T18:30:41.391Z,1,Assault/Battery Offenses (Domestic)
+1c23bbda-b6de-4a71-bfda-942390ebfa93,***,2026-12-09T18:40:22.774Z,266,Motor Vehicle Theft/Stolen
+bf96759d-17b2-4e30-a5a9-6a490b79e9ad,***,2026-12-09T19:34:03.729Z,481,Drugs/Narcotics
+3faa7fa3-429f-48ce-bd72-d9ef047d7b5e,***,2026-12-09T19:58:38.324Z,478,Hit and Run/Car Accident
+fbdaffaa-b551-41e4-9d6a-983ebac78a48,***,2026-12-09T20:11:07.285Z,5094,Obstructing the Police (Fleeing/Eluding)
+aa0097b8-129e-487b-8cfa-9240cc878e2d,***,2026-12-09T20:33:17.072Z,478,Hit and Run/Car Accident
+58d8b6b6-cd87-4531-a271-0bf6d7a2a297,***,2026-12-10T12:39:56.886Z,13,Larceny/Theft Offenses
+2b07c857-1d88-4175-9e42-ca8678f78cbf,***,2026-12-10T13:01:05.989Z,12,Larceny/Theft Offenses
+5d765e85-5f25-4183-bcc4-bccb0a97a128,***,2026-12-10T14:28:05.315Z,12,Larceny/Theft Offenses
+73910e48-243c-47da-b6ef-f3bd052199f4,***,2026-12-10T15:36:53.584Z,3,Larceny/Theft Offenses
+a6b0bc6e-0cd1-42b7-ac5a-ca4b7c30c42e,***,2026-12-10T16:48:19.415Z,5018,Obstructing Justice
+4ab492d2-c2e5-4674-9885-bc64b151725c,***,2026-12-10T18:23:50.161Z,483,Obstructing the Police (Fleeing/Eluding)
+9715a25d-ce9a-4c87-92aa-73d4f2d70916,***,2026-12-10T18:48:25.735Z,1,Motor Vehicle Theft/Stolen
+a29b1423-fe59-4154-9109-6ff092f383bf,***,2026-12-10T20:11:45.755Z,476,Drugs/Narcotics
+c20c76e1-82e8-4635-ab7e-2d152565805c,***,2026-12-10T20:55:04.282Z,474,Welfare Check
+e76f1c93-e869-4aef-82a5-ec9e232d1547,***,2026-12-11T09:16:36.310Z,1,Assault/Battery Offenses (Domestic)
+f629efbe-79e4-4866-ac51-710718a7dccb,***,2026-12-11T09:19:49.968Z,1,Assault/Battery Offenses (Domestic)
+9f461360-0ad4-4dbc-9fd5-a2876c71ec09,***,2026-12-11T12:24:17.672Z,5103,Wanted Person (Arrest Warrant/Fugitive)
+586bfe8c-bf46-4ea1-8cb5-83873fb17504,***,2026-12-11T13:09:46.972Z,5103,Wanted Person (Arrest Warrant/Fugitive)
+62a2a0c2-c11a-44f7-953d-d2f1a7b063e8,***,2026-12-11T14:20:55.728Z,3,Destruction/Damage/Vandalism of Property
+60469add-0e81-4c12-ad0d-9c284db33b58,***,2026-12-11T14:21:56.618Z,475,Destruction/Damage/Vandalism of Property
+1ffc9999-4530-499a-8fc4-ee6a4098a6a7,***,2026-12-11T14:23:39.575Z,5080,Destruction/Damage/Vandalism of Property
+43f7dc3b-df3f-4e02-91fe-45bf57300cbf,***,2026-12-11T14:47:02.156Z,481,Destruction/Damage/Vandalism of Property
+fa868bed-653f-44dd-b68d-9afdd827f47d,***,2026-12-11T15:07:21.824Z,481,Destruction/Damage/Vandalism of Property
+b595c28c-c84e-4cbe-8aa4-414f5a2284ac,***,2026-12-11T15:12:48.597Z,5103,Wanted Person (Arrest Warrant/Fugitive)
+48c02a86-7a0b-4d6a-82f3-8480b7a01a35,***,2026-12-11T15:49:02.538Z,476,Drugs/Narcotics
+a72c559b-be6f-4639-b59e-58fc0c8d9a17,***,2026-12-11T16:51:20.365Z,475,Destruction/Damage/Vandalism of Property
+7e5fbe57-29d3-4166-830d-0d5dcc4bc99b,***,2026-12-11T17:35:09.071Z,1,Welfare Check
+ce43ef8c-ac6a-44f9-9781-efb392a5e683,***,2026-12-11T18:18:50.522Z,476,Drugs/Narcotics
+af4211eb-97f5-4c63-8e44-d7d41632dd62,***,2026-12-11T18:33:53.147Z,480,Destruction/Damage/Vandalism of Property
+7821c358-416a-43b2-a2c0-97a627366306,***,2026-12-12T12:28:50.955Z,5101,Motor Vehicle Theft/Stolen
+3bb1e22a-e3c1-4086-ae33-d1e99635a4e6,***,2026-12-12T13:35:41.590Z,5101,Motor Vehicle Theft/Stolen
+951f2ffa-fdfc-4eec-a31c-cd61673e550e,***,2026-12-12T13:47:28.444Z,1,Motor Vehicle Theft/Stolen
+69f4391f-2610-4210-a39a-bb0f752f26ad,***,2026-12-12T15:33:09.539Z,5101,Wanted Person (Arrest Warrant/Fugitive)
+7c8e1441-0099-4e28-9242-16a801acd2e7,***,2026-12-12T17:21:42.406Z,483,Hit and Run/Car Accident
+247c9484-33a7-48e3-9a9d-1600d29ca263,***,2026-12-12T17:23:01.514Z,1,Hit and Run/Car Accident
+66212e56-0a5c-41e8-99de-371ea097f5c6,***,2026-12-12T18:41:07.021Z,484,Burglary/Breaking & Entering
+a8b90182-7f37-4023-9a0f-d0eada51c744,***,2026-12-12T18:44:54.735Z,5100,Burglary/Breaking & Entering
+00a44c52-2e80-4599-a0ad-4482a88e40ae,***,2026-12-12T18:45:25.658Z,5100,Burglary/Breaking & Entering
+63487edc-6954-4a22-b523-4a5b17710f4e,***,2026-12-12T19:42:08.448Z,5085,Financial Crime (Embezzlement/Fraud)
+0b77f471-ad66-48ec-bca7-2bcfcf97536b,***,2026-12-12T19:49:28.303Z,8,Financial Crime (Embezzlement/Fraud)
+2e751a8d-bc93-44f1-86e5-3718f1d437c2,***,2026-12-12T20:00:37.008Z,1,Larceny/Theft Offenses
+4d3428bb-facb-466e-b84e-d0e651633b32,***,2026-12-12T20:02:44.399Z,5085,Financial Crime (Embezzlement/Fraud)
+d9834505-55de-481a-9830-1cc53d6dcf2f,***,2026-12-12T20:19:53.394Z,8,Financial Crime (Embezzlement/Fraud)
+799eb66f-e4bc-42ba-aaa7-63c09400930b,***,2026-12-12T20:37:40.551Z,8,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless)
+e2fb45dd-082a-4796-b5f9-0f731d6fd476,***,2026-12-12T21:01:47.418Z,482,Larceny/Theft Offenses
+5e622d3f-1c21-42dc-847b-d8b01a48a62d,***,2026-12-12T21:40:47.822Z,476,Drugs/Narcotics
+aa21292e-260e-4018-b091-d63a275b2f19,***,2026-12-12T23:31:43.823Z,1,Assault/Battery Offenses (Domestic)
+34e24f22-1323-45b1-9fab-408f7475075e,***,2026-12-13T00:05:56.644Z,1,Assault/Battery Offenses (Domestic)
+6e6fcd4e-9d05-4753-b281-3da882f09a10,***,2026-12-13T02:51:42.037Z,1,Weapons Offense (Guns/Shots Fired)
+8b5770d8-cb2d-4106-a2f8-470b1d486d26,***,2026-12-13T03:01:20.518Z,479,Wanted Person (Arrest Warrant/Fugitive)
+620a925e-188f-4833-ad01-b3c73202e32e,***,2026-12-13T04:17:27.218Z,479,Wanted Person (Arrest Warrant/Fugitive)
+1f6264d0-1ec8-43f4-a8e5-78104200a0f4,***,2026-12-13T12:42:07.049Z,5101,Wanted Person (Arrest Warrant/Fugitive)
+a3fcddd2-9234-47b1-803e-f2f126278b2f,***,2026-12-13T13:04:16.993Z,5101,Wanted Person (Arrest Warrant/Fugitive)
+79c0ca79-083b-4356-88e0-af05c260834f,***,2026-12-13T13:22:46.500Z,5101,Motor Vehicle Theft/Stolen
+763dbd92-1515-48b9-b54e-a5a0f340f643,***,2026-12-13T13:53:41.610Z,1,Motor Vehicle Theft/Stolen
+3ac68774-931f-497a-9f56-39c2288ac254,***,2026-12-13T15:54:00.983Z,5101,Wanted Person (Arrest Warrant/Fugitive)
+299bd35b-adcb-4615-a8f1-432a0e8d7e24,***,2026-12-13T16:07:20.287Z,5101,Wanted Person (Arrest Warrant/Fugitive)
+502760f1-e5ce-46ff-a9eb-e85ec0302b1e,***,2026-12-13T23:12:35.792Z,476,Drugs/Narcotics
+d443d2d3-2697-4b3e-bc76-4985fd1e74fd,***,2026-12-14T00:03:18.386Z,478,Obstructing the Police (Fleeing/Eluding)
+53400e58-92a1-4a73-afc7-3771d82fc071,***,2026-12-14T05:07:48.660Z,1,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless)
+e7833cfb-c8d1-4b92-9ed1-8ce25fd0d6d0,***,2026-12-14T05:12:37.801Z,478,Obstructing the Police (Fleeing/Eluding)
+355b4013-b006-46cd-a650-14be7c9b1e09,***,2026-12-14T05:35:54.965Z,478,Obstructing the Police (Fleeing/Eluding)
+9e4f5e27-90cb-49b7-8b71-19ca227f91c2,***,2026-12-14T12:39:46.375Z,480,Destruction/Damage/Vandalism of Property
+981dcb50-d893-4cda-9464-90919470e993,***,2026-12-14T15:28:17.655Z,478,Obstructing the Police (Fleeing/Eluding)
