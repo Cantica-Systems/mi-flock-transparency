@@ -5,14 +5,14 @@ Visit Flock
 Muskegon MI PD
 Transparency Portal
 
-Last updated: Mon Dec 07 2026
+Last updated: Wed Dec 16 2026
 
 Overview
 
 Muskegon MI PD uses Flock Safety technology to capture objective evidence without compromising on individual privacy. Muskegon MI PD utilizes retroactive search to solve crimes after they've occurred. Additionally, Muskegon MI PD utilizes real time alerting of hotlist vehicles to capture wanted criminals. In an effort to ensure proper usage and guardrails are in place, they have made the below policies and usage statistics available to the public.
 
 Community Impact
-117
+121
 MICHIGAN SUCCESS STORIES IN THE NEWS
 Featured Success Stories
 
@@ -36,13 +36,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-165,516
+342,506
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-76
+70
 
 Hotlists Alerted On
 
@@ -54,7 +54,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-2,202
+2,347
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
