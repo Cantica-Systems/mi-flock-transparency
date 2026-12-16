@@ -6,7 +6,7 @@ Visit Flock
 Portage MI PD
 Transparency Portal
 
-Last updated: Mon Dec 07 2026
+Last updated: Wed Dec 16 2026
 
 Overview
 
@@ -69,13 +69,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-404,299
+792,231
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-203
+199
 
 Hotlists Alerted On
 
@@ -87,7 +87,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,593
+4,295
 
 Sharing Network Data With
 
@@ -479,7 +479,6 @@ Cleveland Clinic OH PD
 Cleveland Heights OH PD
 Cleveland Metro Parks OH PD
 Cleveland OH Division of Police
-Cleveland OH Metropolitan Schools Police Department
 Cleveland TN PD
 Clinton County IA SO
 Clinton County MI SO
@@ -830,7 +829,6 @@ Georgetown KY PD
 Georgia Dept. of Corrections Intelligence Unit (GA)
 Germantown TN PD
 Giles County TN SO
-Giles County VA SO
 Glasford IL PD
 Glasgow KY PD
 Glen Carbon IL PD
@@ -873,7 +871,7 @@ Gratiot County MI SO
 Graves County KY SO
 Grayslake IL PD
 Grayson County VA SO
-Great Parks of Hamilton County OH PD
+Great Parks of Hamilton County OH
 Greater Cleveland Regional Transit Authority OH PD
 Green Bay WI PD
 Green Lake County WI SO
@@ -1000,7 +998,6 @@ Holmen WI PD
 Holmes County SO OH
 Homecroft IN PD
 Homer Village NY PD
-Hometown IL PD
 Homewood IL PD
 Hoopeston IL PD
 Hope IN PD
@@ -1682,7 +1679,6 @@ Odessa MO PD
 Ogden Dunes IN PD
 Ogle County IL SO
 Oglesby IL PD
-OH - Blanchester PD
 OH - Bridgeport PD
 OH - Butler County SO
 OH - Chillicothe PD
@@ -2315,7 +2311,6 @@ Van Wert OH PD
 Vandalia IL PD
 Vandalia OH PD
 Vanderburgh County IN SO
-Vermillion County IN SO
 Vernon County WI SO
 Vernon Hills IL PD
 Vernon Parish LA SO
