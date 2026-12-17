@@ -1,7 +1,4 @@
 "id","userId","searchDate","networkCount","offenseType"
-"b5dee3a3-3b81-4615-8a96-c9f071829bc4","***","2026-11-16T14:02:54.766Z","3","Burglary/Breaking & Entering"
-"018435d5-4e0c-4423-a8de-adb9b025fe24","***","2026-11-16T20:00:35.271Z","2","Burglary/Breaking & Entering"
-"e2e39d6f-0f32-42b5-be05-c493765472e8","***","2026-11-16T20:02:21.689Z","923","Hit and Run/Car Accident"
 "4dff4602-b981-4827-b289-42ffdb005894","***","2026-11-17T08:05:26.605Z","2","Motor Vehicle Theft/Stolen"
 "3df861ef-a512-473b-95a2-196da65f8a53","***","2026-11-17T14:34:17.148Z","2","Hit and Run/Car Accident"
 "aacf4e7f-88d6-45a6-9aa4-3f44cec17f35","***","2026-11-17T15:44:39.414Z","2","Hit and Run/Car Accident"
@@ -69,3 +66,5 @@
 "fddf396c-add4-4b08-9eb3-a28bc9ad3cb8","***","2026-12-15T03:04:15.292Z","889","Drugs/Narcotics"
 "09cf36c7-394f-46a9-aeca-2b84b5ad78d4","***","2026-12-15T11:13:40.156Z","11","Hit and Run/Car Accident"
 "72a46aeb-3718-489f-b71c-4bd996d46d5e","***","2026-12-15T19:21:03.582Z","884","Stolen Property Offenses"
+"9b1ee9a8-5435-42a2-9212-8e357927ddda","***","2026-12-16T17:07:34.094Z","6","Hit and Run/Car Accident"
+"adf52bd7-7d37-4f15-8a6c-2275d72caec7","***","2026-12-16T23:33:19.654Z","2","Wanted Person (Arrest Warrant/Fugitive)"
