@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Wed Dec 16 2026
+Last updated: Thu Dec 17 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,804,583
+1,800,164
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,206
+1,199
 
 Hotlists Alerted On
 
@@ -99,14 +99,14 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,674
+5,686
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Larceny/Theft Offenses
-Motor Vehicle Theft/Stolen
 Obstructing the Police (Fleeing/Eluding)
+Motor Vehicle Theft/Stolen
 Wanted Person (Arrest Warrant/Fugitive)
 Drugs/Narcotics
 
@@ -637,6 +637,7 @@ Bainbridge Township OH PD
 Baker County FL SO
 Baldwin County GA SO
 Barberton OH PD
+Bardstown PD KY
 Bargersville IN PD
 Barry County MI SO
 Bartholomew County IN SO
@@ -659,6 +660,7 @@ Bourbonnais IL PD
 Bowling Green KY PD
 Braidwood IL PD
 Bridgeport Township MI PD
+Bridgeton MO PD
 Bristol IN PD
 Brookhaven GA PD
 Brookville NY PD
@@ -706,6 +708,7 @@ Clinton County SO - OH
 Clinton Township MI PD
 Clio MI PD
 Cobb County GA PD
+Cocke County TN SO
 Coldwater MI PD
 Coles County IL SO
 College Park GA PD
@@ -756,6 +759,7 @@ Eau Claire County WI SO
 Ecorse MI PD
 Edinburgh IN PD
 Elizabethtown KY PD
+Elk Rapids MI PD
 Elkhart County IN SO
 Elkhart PD IN
 Elmore OH PD
@@ -896,6 +900,7 @@ Indiana Department of Natural Resources
 Indiana State Police IN PD
 Indianapolis International Airport IN PD
 Ingalls IN PD
+Iowa Department of Corrections
 Ironwood PSD MI
 Iroquois IL SO
 Itasca IL PD
@@ -1089,6 +1094,7 @@ OH - Jefferson County Drug Task Force
 OH - Johnny Appleseed Metropolitan Park District PD
 OH - Mariemont PD
 OH - Milford PD
+OH - Willard PD
 OH - Williamsburg PD
 OH- Springfield Township PD (Hamilton Co)
 Ohio County SO WV
@@ -1309,6 +1315,7 @@ Whitestown IN PD
 Whitewater WI PD
 Whitley County IN Prosector
 Wickliffe OH PD
+Williamson County TN SO
 Willoughby OH PD
 Willow Springs IL PD
 Wilmore KY PD
