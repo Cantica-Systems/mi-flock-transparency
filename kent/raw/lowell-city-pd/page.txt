@@ -5,7 +5,7 @@ Visit Flock
 Lowell MI PD
 Transparency Portal
 
-Last updated: Thu Dec 17 2026
+Last updated: Fri Dec 18 2026
 
 Overview
 
@@ -82,13 +82,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-131,069
+130,742
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-30
+26
 
 Hotlists Alerted On
 
@@ -100,16 +100,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-85
+86
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
-Larceny/Theft Offenses
 Financial Crime (Embezzlement/Fraud)
+Welfare Check
 Missing/Endangered Person/Runaway
+Larceny/Theft Offenses
 Hit and Run/Car Accident
-Stolen Property Offenses
 
 Sharing Network Data With
 
