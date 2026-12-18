@@ -6,7 +6,7 @@ Visit Flock
 Holland MI PD
 Transparency Portal
 
-Last updated: Thu Dec 17 2026
+Last updated: Fri Dec 18 2026
 
 Overview
 
@@ -104,7 +104,7 @@ Total Number of Plates searched by HPD
 
 Total user search sessions over the last 30 days.
 
-120
+118
 Top 5 Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -112,8 +112,8 @@ Offense Types used for LPR searches in the last 30 days.
 Larceny/Theft Offenses
 Hit and Run/Car Accident
 Wanted Person (Arrest Warrant/Fugitive)
-Weapons Offense (Guns/Shots Fired)
 Stolen Property Offenses
+Missing/Endangered Person/Runaway
 Policy & Trust
 
 Holland City ALPR System
