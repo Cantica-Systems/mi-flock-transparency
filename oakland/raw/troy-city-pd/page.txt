@@ -6,13 +6,46 @@ Visit Flock
 Troy MI PD
 Transparency Portal
 
-Last updated: Sun Sep 13 2026
+Last updated: Fri Oct 30 2026
 
 Overview
 
 The Troy Police Department uses Flock Safety technology to capture objective evidence without compromising on individual privacy. The Troy Police Department utilizes retroactive search to solve crimes after they've occurred. Additionally, The Troy Police Department utilizes real time alerting of hotlist vehicles to capture wanted criminals. In an effort to ensure proper usage and guardrails are in place, they have made the below policies and usage statistics available to the public.
 
 Community Impact
+Success Stories from the City of Troy
+
+Package Theft Suspects Arrested
+
+September 29, 2026 - The Troy Police Department has arrested two individuals following an investigation into a series of package thefts at Somerset Park Apartments.
+Over the past several weeks, the Troy Police Department became aware of multiple thefts of packages delivered to residents at the apartment complex, including deliveries from Amazon and FedEx.
+The investigation advanced when investigators observed a social media post describing a package theft that had not been formally reported. They contacted the victim and obtained additional information related to the incident.
+Using law enforcement resources, including Flock automated license plate reader (ALPR) technology, a tool that assists in identifying vehicles connected to criminal activity, investigators identified a suspect vehicle believed to be associated with the thefts. That information was shared with the department's Directed Patrol Unit, whose officers continued working with investigators to identify those involved.
+On Tuesday, September 29, after several weeks of coordinated investigative efforts, investigators and Directed Patrol Unit officers worked together to make two arrests following additional package thefts at Somerset Park Apartments.
+
+Stolen Vehicle Recovered
+
+September 28, 2026 - A Troy Flock camera alert identified a stolen rental vehicle. The vehicle, a blue Hyundai Elantra with an Ohio license plate was traveling westbound on Maple. Officers used the alert to locate the vehicle at Livernois and Maple. The driver of the vehicle was identified and arrested. The vehicle was impounded and the rental company was notified.
+
+Hit and Run Driver Identified
+
+September 20, 2026 - A Troy resident reported a hit-and-run crash that occurred on 09/19/2026. The victim described the suspect vehicle and was able to obtain two letters from the license plate. The investigating officer conducted a Flock query in the area of the crash which showed the suspect vehicle with fresh front-end damage. The Flock data helped confirm timeline and direction of travel. The investigating officer responded to the vehicle owners home and identified the driver, who admitted involvement. A citation was issued for Fail to Stop and Identify.
+
+Wanted Vehicle Recovered
+
+September 16, 2026 - Hazel Park Police broadcast information to area police departments that a vehicle had fled from a traffic stop. The fleeing vehicle passed by a Troy Flock camera and was eventually located in the parking lot of a shopping plaza in Troy. The driver was arrested and turned over to the Hazel Park Police.
+
+Wanted Vehicle Recovered
+
+September 14, 2026 - Officers received a Flock alert for a gold Dodge Challenger flagged as a felony wanted vehicle out of Taylor PD for Fleeing & Eluding Police. Officers located the vehicle backed into a parking space at 1500 W Big Beaver. Taylor PD requested the male occupant be placed under arrest for the crime in their jurisdiction. The vehicle was impounded with a hold for Taylor PD.
+
+Stolen Vehicle Recovered
+
+September 3, 2026 - A Troy Flock camera alert identified a stolen rental vehicle. The vehicle, a gray Jeep Wrangler with a Maryland license plate was traveling eastbound on Big Beaver. Officers used the alert to locate the vehicle at Hotel Indigo. The driver of the vehicle was identified and released. The vehicle was impounded and the rental company was notified.
+
+Stolen Vehicle Recovered
+
+September 2, 2026 - Bloomfield Township PD broadcast a Flock hit on a stolen Honda Fit with Texas registration approaching the Troy city limits. Troy SIU Detectives located the vehicle parked at the Somerset Collection and performed surveillance. Detectives arrested the suspect when they returned to the stolen car. The keys, suspect’s Texas ID, and the vehicle was impounded.
 In the Michigan News
 MANCELONA, MI
 6/1/2026
@@ -72,25 +105,25 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,250,883
+1,137,070
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-407
+343
 
 Hotlists Alerted On
 
 National and statewide hotlist sources.
 
-NCMEC Amber Alert, Wisconsin DOJ, MI LEIN
+Wisconsin DOJ, MI LEIN, NCMEC Amber Alert
 
 Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,830
+3,033
 
 Sharing Network Data With
 
@@ -105,6 +138,7 @@ Alpena County MI SO
 Antrim County SO MI
 Armada MI PD
 Auburn Hills MI PD
+Barry County MI SO
 Battle Creek MI PD
 Berrien County MI SO
 Beverly Hills MI PD
@@ -120,7 +154,6 @@ Canton Township MI PD
 Cass County MI SO
 Charter Township of Buena Vista MI PD
 Chesterfield Twp MI PD
-Chesterton IN PD
 Chikaming Twp MI PD
 Clawson MI PD
 Clayton Township PD MI
@@ -199,15 +232,11 @@ Metamora Township MI PD
 Metro Police Authority of Genesee County MI
 MI - Bloomfield Public Safety
 MI - Riverview PD
-MI - Saginaw County SO
-MI - Village of Middleville
 Michigan Department of Attorney General
 Michigan Department of Corrections (MDOC)
 Michigan Department of Natural Resources
-Michigan Senate MI PD
 Michigan State Police
 Milan MI PD
-Milford MI PD
 Missouri Information Analysis Center
 Monroe County MI SO
 Monroe MI PD
@@ -239,13 +268,13 @@ Rockford Dept of Public Safety MI
 Romulus MI PD
 Roseville MI PD
 Royal Oak MI PD
+Saginaw County MI SO
 Saginaw MI PD
 Saginaw Township MI PD
 Saginaw Valley State University MI PD
 Saint Clair Shores MI PD
 Schoolcraft College MI PD
 Shelby Township MI PD
-South Lyon MI PD
 Southfield MI PD
 Spring Arbor MI PD
 Springport Twp MI PD
