@@ -4,7 +4,7 @@ One repo for [Flock Safety transparency portals](https://transparency.flocksafet
 
 | County | Folder | Live portals |
 |---|---|---|
-| Kent | [`kent/`](kent/) | Grand Rapids PD, Kent County SO, Walker, Wyoming, Grandville, Lowell, Rockford DPS |
+| Kent | [`kent/`](kent/) | Grand Rapids PD, Kent County SO, Walker, Wyoming, Grandville, Lowell, Rockford DPS, Kentwood PD |
 | Ottawa | [`ottawa/`](ottawa/) | Holland PD |
 | Kalamazoo | [`kalamazoo/`](kalamazoo/) | Kalamazoo DPS, Portage PD |
 | Muskegon | [`muskegon/`](muskegon/) | Muskegon PD |

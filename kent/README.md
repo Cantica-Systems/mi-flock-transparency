@@ -9,6 +9,7 @@ This is an archive of [Flock Safety transparency portals](https://transparency.f
 - **Grandville PD**, `https://transparency.flocksafety.com/grandville-pd-mi`
 - **Lowell PD**, `https://transparency.flocksafety.com/lowell-mi-pd`
 - **Rockford Dept of Public Safety**, `https://transparency.flocksafety.com/rockford-dept-of-public-safety-mi`
+- **Kentwood PD**, `https://transparency.flocksafety.com/kentwood-mi-pd`
 
 Latest summary: [`SNAPSHOT.md`](SNAPSHOT.md).
 
@@ -29,6 +30,7 @@ data/
   grandville-city-pd/
   lowell-city-pd/
   rockford-dps/
+  kentwood-city-pd/
 
 raw/
   <agency>/page.txt          visible portal text; git history is the series
@@ -41,7 +43,7 @@ Share lists are the current portal snapshot. `git log -p data/kent-county-so/sha
 
 Agencies pick which summary widgets to publish. A blank `stats.csv` cell (shown as a dash in [`SNAPSHOT.md`](SNAPSHOT.md)) means that figure was not on the page. The public search-audit CSV is the record this archive is built from; a portal with no audit file is not a completed snapshot.
 
-Guessed slugs (ad-hoc probe, not daily): Kentwood MI PD, East Grand Rapids MI PD, Plainfield Twp MI.
+Guessed slugs (ad-hoc probe, not daily): East Grand Rapids MI PD, Plainfield Twp MI.
 
 ## Columns (search audits)
 
