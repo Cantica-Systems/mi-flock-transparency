@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Fri Dec 18 2026
+Last updated: Sat Dec 19 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,805,999
+1,804,892
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,240
+1,267
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,708
+5,691
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
