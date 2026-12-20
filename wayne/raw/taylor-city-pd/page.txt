@@ -5,7 +5,7 @@ Visit Flock
 Taylor MI PD
 Transparency Portal
 
-Last updated: Sat Dec 19 2026
+Last updated: Sun Dec 20 2026
 
 Overview
 
@@ -108,7 +108,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-2,260,408
+2,256,133
 
 Number of Searches
 
@@ -126,7 +126,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,939
+4,883
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.

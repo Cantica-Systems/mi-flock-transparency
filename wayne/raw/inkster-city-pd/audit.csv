@@ -1,6 +1,4 @@
 "id","searchDate","networkCount","offenseType"
-"0a21ab0f-2e39-4649-ad02-6b4d4961c326","2026-11-19T19:53:32.533Z","23","Larceny/Theft Offenses"
-"d48e8a0b-6d88-408e-9101-801c285ac22c","2026-11-19T20:07:32.058Z","4","Larceny/Theft Offenses"
 "99708cbb-339a-41c0-b243-639ac01cfc45","2026-11-21T08:40:00.600Z","9","Motor Vehicle Theft/Stolen"
 "3ae6367e-3f7b-4164-9243-a62a7ac5ab68","2026-11-23T02:06:57.662Z","10","Burglary/Breaking & Entering"
 "673d1e77-4da5-4767-a76b-6e7f4be1d58c","2026-11-23T06:09:15.569Z","39","Assault/Battery Offenses (Domestic)"
@@ -35,3 +33,6 @@
 "cde8019e-e37d-4496-b637-9f3e279b4ac2","2026-12-11T02:48:31.615Z","2","Assault/Battery Offenses (Domestic)"
 "9093adb6-60dd-4f2c-9a0c-a45f9b315f1d","2026-12-11T03:54:59.617Z","8","Assault/Battery Offenses (Domestic)"
 "f2e24211-21fa-4f37-8d5f-f255b5fbf7ff","2026-12-13T05:38:04.444Z","2","Obstructing the Police (Fleeing/Eluding)"
+"482759cc-76e7-4a34-9213-56b31c65330b","2026-12-19T00:52:47.060Z","2","Weapons Offense (Guns/Shots Fired)"
+"4c8b7443-40d4-41eb-b47f-f5f64ad3d171","2026-12-19T03:01:11.022Z","4970","Motor Vehicle Theft/Stolen"
+"63ba7762-915d-4b14-8953-62a91c65b86c","2026-12-19T05:47:53.812Z","5","Weapons Offense (Guns/Shots Fired)"
