@@ -5,7 +5,7 @@ Visit Flock
 Lowell MI PD
 Transparency Portal
 
-Last updated: Mon Dec 21 2026
+Last updated: Tue Dec 22 2026
 
 Overview
 
@@ -82,7 +82,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-129,452
+127,865
 
 Number of Searches
 
@@ -100,7 +100,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-92
+89
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
