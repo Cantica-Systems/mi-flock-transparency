@@ -1,5 +1,4 @@
 "id","searchDate","networkCount","offenseType"
-"750c5325-c938-4849-b735-866d1f5c4b79","2026-11-22T00:30:31.789Z","2","Assault/Battery Offenses"
 "21ff9d6a-4e9b-40ab-869f-7407fc87f146","2026-11-23T08:43:42.327Z","23","Assault/Battery Offenses"
 "6fe95c63-d216-472c-ab40-5c6a556d1a5f","2026-11-23T08:56:16.476Z","23","Motor Vehicle Theft/Stolen"
 "54060e02-431d-4fc5-bd02-e2d15c18f7ae","2026-11-23T09:01:21.881Z","23","Assault/Battery Offenses"
@@ -69,3 +68,6 @@
 "e68c4323-9697-4830-9222-1d828f758769","2026-12-19T07:52:40.546Z","23","Assault/Battery Offenses (Domestic)"
 "94bf9e1d-447e-4b5c-b84e-a73432ad05d1","2026-12-19T08:00:41.725Z","23","Assault/Battery Offenses (Domestic)"
 "8746c35c-eeea-48eb-9859-d88da1bd4567","2026-12-19T08:15:28.939Z","23","Assault/Battery Offenses (Domestic)"
+"a3555bc0-23d3-4e3b-89aa-b332577ea391","2026-12-22T15:58:49.310Z","2","Hit and Run/Car Accident"
+"83fa6d90-571f-47e4-8cbe-11d97ff56c31","2026-12-22T21:14:16.787Z","4919","Obstructing the Police (Fleeing/Eluding)"
+"98fb6508-a93a-448a-be44-d782f20037ce","2026-12-22T22:22:02.396Z","14","Obstructing the Police (Fleeing/Eluding)"
