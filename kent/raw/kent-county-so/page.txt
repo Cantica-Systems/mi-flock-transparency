@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Wed Dec 23 2026
+Last updated: Thu Dec 24 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,778,182
+1,788,867
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,252
+1,248
 
 Hotlists Alerted On
 
@@ -99,14 +99,14 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,737
+5,767
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Larceny/Theft Offenses
-Motor Vehicle Theft/Stolen
 Obstructing the Police (Fleeing/Eluding)
+Motor Vehicle Theft/Stolen
 Wanted Person (Arrest Warrant/Fugitive)
 Drugs/Narcotics
 
@@ -759,6 +759,7 @@ Eaton Rapids MI PD
 Eau Claire County WI SO
 Ecorse MI PD
 Edinburgh IN PD
+Edmundson MO PD
 Elizabethtown KY PD
 Elk Rapids MI PD
 Elkhart County IN SO
@@ -1326,6 +1327,7 @@ Wixom MI PD
 Wolverine Lake MI PD
 Wood Dale IL PD
 Woodford County IL SO
+Woodhaven MI PD
 Woodlawn OH PD
 Wooster OH PD
 Wright City MO PD

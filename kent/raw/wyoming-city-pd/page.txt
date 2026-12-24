@@ -6,7 +6,7 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Tue Dec 22 2026
+Last updated: Wed Dec 23 2026
 
 Overview
 
@@ -97,7 +97,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,061,498
+1,070,536
 
 Number of Searches
 
@@ -115,7 +115,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-6,116
+6,166
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -2164,7 +2164,6 @@ Park Hills MO PD
 Parma Heights OH PD
 Parma OH PD
 Pentwater MI PD
-Peoria IL PD
 Peotone IL PD
 Perkins Township OH PD
 Perry County MO SO
