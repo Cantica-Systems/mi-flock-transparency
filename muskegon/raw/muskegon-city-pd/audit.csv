@@ -1,8 +1,4 @@
 "id","userId","searchDate","networkCount","offenseType"
-"30f0883f-b652-4a1d-8681-db27ec755397","***","2026-11-23T07:46:57.848Z","7","Motor Vehicle Theft/Stolen"
-"0bd4fa4f-1d03-4304-ba16-772e67ea9a61","***","2026-11-23T08:11:24.117Z","7","Motor Vehicle Theft/Stolen"
-"e867e2d0-d5a5-49b6-82d1-25e132d26ef6","***","2026-11-23T08:30:02.123Z","2","Motor Vehicle Theft/Stolen"
-"8a2d1374-c6ec-4592-bfb8-81f451319061","***","2026-11-23T13:55:17.245Z","919","Weapons Offense (Guns/Shots Fired)"
 "01a8f819-bb52-46de-ab61-3137ae00fe65","***","2026-11-24T01:09:51.689Z","919","Weapons Offense (Guns/Shots Fired)"
 "58014e20-cf29-4c0a-ab00-f9acd0e56dcd","***","2026-11-26T03:50:52.240Z","2","Motor Vehicle Theft/Stolen"
 "871956ac-2624-4325-ac02-a76d1b2cbc1f","***","2026-11-26T05:11:38.190Z","7","Motor Vehicle Theft/Stolen"
@@ -51,3 +47,4 @@
 "cc91b687-7ae6-4080-a3de-4fcf3d31468b","***","2026-12-21T15:34:13.189Z","2","Obstructing the Police (Fleeing/Eluding)"
 "121609d5-ce34-439b-aded-2f941235e819","***","2026-12-22T18:30:32.366Z","2","Motor Vehicle Theft/Stolen"
 "d862d6ae-6fcf-417b-9cfa-9d599515f5fd","***","2026-12-22T23:20:04.649Z","2","Weapons Offense (Guns/Shots Fired), Hit and Run/Car Accident"
+"b20eb13b-a049-4ce3-8ece-53045c1552c5","***","2026-12-23T20:04:49.671Z","2","Missing/Endangered Person/Runaway"
