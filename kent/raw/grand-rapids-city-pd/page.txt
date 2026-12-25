@@ -6,7 +6,7 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Thu Dec 24 2026
+Last updated: Fri Dec 25 2026
 
 Overview
 
@@ -106,13 +106,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-696,384
+690,002
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
 Total user search sessions over the last 30 days.
 
-740
+734
 
 Hotlists Alerted On
 
@@ -124,7 +124,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,721
+4,634
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -1278,7 +1278,6 @@ Perrysburg Twp OH PD
 Peru IN PD
 Phelps County NE SO
 Pierce Township OH PD
-Pike County IL SO
 Pine County MN SO
 Pine Hill AL PD
 Pinellas County FL SO
