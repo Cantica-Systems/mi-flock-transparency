@@ -6,7 +6,7 @@ Visit Flock
 Portage MI PD
 Transparency Portal
 
-Last updated: Fri Dec 25 2026
+Last updated: Sat Dec 26 2026
 
 Overview
 
@@ -69,13 +69,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-844,107
+833,838
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-210
+208
 
 Hotlists Alerted On
 
@@ -87,7 +87,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,928
+3,872
 
 Sharing Network Data With
 
