@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Fri Dec 25 2026
+Last updated: Sat Dec 26 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,778,593
+1,754,067
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,241
+1,220
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,716
+5,584
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -751,6 +751,7 @@ Dubois County IN SO
 Dubuque IA PD
 Dunwoody GA PD
 DuPage County IL SO
+Earlham IA PD
 East Lansing MI PD
 East Peoria IL PD
 Eastern Adams Regional PA PD
