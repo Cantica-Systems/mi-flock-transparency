@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Sat Dec 26 2026
+Last updated: Sun Dec 27 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,754,067
+1,762,322
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,220
+1,208
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,584
+5,464
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -686,6 +686,7 @@ Carrollton GA PD
 Carterville IL PD
 Cass County IN SO
 Cass County MI SO
+Castle Shannon PA PD
 Cedar Lake IN PD
 Centralia IL PD
 Charleston IL PD

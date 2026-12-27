@@ -5,7 +5,7 @@ Visit Flock
 Rockford Dept of Public Safety MI
 Transparency Portal
 
-Last updated: Sat Dec 26 2026
+Last updated: Sun Dec 27 2026
 
 Overview
 
@@ -72,13 +72,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-188,356
+190,760
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-18
+17
 
 Hotlists Alerted On
 
@@ -90,13 +90,12 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-87
+83
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Larceny/Theft Offenses
-Destruction/Damage/Vandalism of Property
 Threats/Harassment
 Assault/Battery Offenses (Domestic)
 Juvenile Delinquency
