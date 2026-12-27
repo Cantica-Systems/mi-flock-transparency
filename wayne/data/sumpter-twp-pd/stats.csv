@@ -97,4 +97,5 @@ captured_at,last_updated,retention,lpr_cameras,unique_vehicles,searches,hotlists
 2026-12-24T21:02:39Z,Thu Dec 24 2026,30 days,4,27116,17,"FBI National Hotlist, MI LEIN, NCMEC Amber Alert",31,190,,17,0
 2026-12-25T21:02:35Z,Fri Dec 25 2026,30 days,4,26585,18,"FBI National Hotlist, MI LEIN, NCMEC Amber Alert",32,190,,18,1
 2026-12-26T21:02:42Z,Sat Dec 26 2026,30 days,4,25972,18,"FBI National Hotlist, MI LEIN, NCMEC Amber Alert",32,190,,18,0
+2026-12-27T21:02:42Z,Sun Dec 27 2026,30 days,4,25684,19,"FBI National Hotlist, MI LEIN, NCMEC Amber Alert",35,190,,19,1
 backfill,,,,,,,,,,,0
