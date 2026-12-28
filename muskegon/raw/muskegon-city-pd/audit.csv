@@ -1,6 +1,4 @@
 "id","userId","searchDate","networkCount","offenseType"
-"48e1976c-3a22-4e0f-aca7-e9dc08048889","***","2026-11-27T11:39:08.089Z","2","Motor Vehicle Theft/Stolen"
-"8586d74f-4a49-4136-bc83-1ec29b8a2b60","***","2026-11-27T13:43:57.566Z","2","Motor Vehicle Theft/Stolen"
 "3a0975a5-4d21-48f7-ae4c-677c9ac2c2cf","***","2026-12-01T07:50:22.127Z","7","Motor Vehicle Theft/Stolen"
 "d18697ed-16a4-4548-9c81-a68843da3113","***","2026-12-01T08:01:30.153Z","2","Motor Vehicle Theft/Stolen"
 "ab25bdfb-158f-4677-b524-68da95135894","***","2026-12-01T08:08:44.139Z","7","Motor Vehicle Theft/Stolen"
@@ -54,3 +52,4 @@
 "f4885c5f-a73d-4ff3-a954-403673f9da41","***","2026-12-25T02:53:55.576Z","7","Motor Vehicle Theft/Stolen"
 "b9a9d394-d0f4-443b-96bc-bd541a034e03","***","2026-12-25T09:11:07.604Z","5066","Motor Vehicle Theft/Stolen"
 "05812b0d-8528-4c6e-ad77-151f4e6ec165","***","2026-12-25T14:08:21.559Z","2","Larceny/Theft Offenses"
+"d0dd6cf0-8094-4cc3-a575-4b2d35d93be9","***","2026-12-27T15:31:43.137Z","908","Motor Vehicle Theft/Stolen"
