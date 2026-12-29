@@ -6,7 +6,7 @@ Visit Flock
 Kalamazoo MI PD
 Transparency Portal
 
-Last updated: Sun Dec 27 2026
+Last updated: Mon Dec 28 2026
 
 Overview
 
@@ -64,13 +64,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-579,824
+574,475
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-840
+863
 
 Hotlists Alerted On
 
@@ -82,7 +82,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-6,145
+6,139
 
 Sharing Network Data With
 
