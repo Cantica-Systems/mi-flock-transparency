@@ -1,5 +1,4 @@
 "id","userId","searchDate","networkCount","offenseType"
-"289971da-7927-4082-9389-985563f0d9bb","***","2026-11-28T04:00:58.564Z","1","Stolen Property Offenses"
 "976717af-bcae-41b7-a02b-b5f719fac242","***","2026-11-29T17:06:33.273Z","1","Hit and Run/Car Accident"
 "61147209-b441-42c7-bfa8-b16bde697b5a","***","2026-11-30T04:07:35.971Z","1","Financial Crime (Embezzlement/Fraud)"
 "4139d1b4-cea7-4230-8a43-a3b9692afb32","***","2026-11-30T19:07:02.363Z","4","Larceny/Theft Offenses"
@@ -70,3 +69,5 @@
 "288dae6b-3d70-4c1c-b227-4565ff1a05e0","***","2026-12-26T19:51:54.494Z","1","Assault/Battery Offenses"
 "6a241818-d650-4c59-92d8-c8b906d8b2ab","***","2026-12-26T20:28:35.385Z","1","Assault/Battery Offenses"
 "3db2e6b1-76cb-4309-a181-9eb25b4d4a4e","***","2026-12-26T21:01:30.897Z","13","Assault/Battery Offenses"
+"d74c84ce-feaa-40a4-a808-808059984220","***","2026-12-28T15:44:34.943Z","11","Motor Vehicle Theft/Stolen"
+"3e977fe3-970f-43cb-a178-4f29d0765e71","***","2026-12-28T16:29:53.026Z","1","Motor Vehicle Theft/Stolen"

@@ -6,7 +6,7 @@ Visit Flock
 Kentwood MI PD
 Transparency Portal
 
-Last updated: Mon Dec 28 2026
+Last updated: Tue Dec 29 2026
 
 Overview
 
@@ -73,13 +73,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-877,260
+876,977
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-408
+413
 
 Hotlists Alerted On
 
@@ -91,7 +91,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,512
+3,439
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -328,7 +328,6 @@ Clayton MO PD
 Clayton Township PD MI
 Clermont County SO - OH
 Cleveland Heights OH PD
-Cleveland OH Division of Police
 Clinton County MI SO
 Clinton County SO - OH
 Clinton TN PD
@@ -1184,7 +1183,6 @@ Peru IN PD
 Petersburg IL PD
 Phelps County NE SO
 Pierce Township OH PD
-Pike County IL SO
 Pine County MN SO
 Pinellas County FL SO
 Pinellas Park FL PD
@@ -1627,7 +1625,6 @@ Receiving Network Data From
 Organizations sharing their data with Kentwood MI PD.
 
 Germantown OH PD
-IN - West Baden Springs PD
 Adams County IL SO
 Adams County IN SO
 Addison IL PD
@@ -1935,6 +1932,7 @@ IA - Eldridge PD
 IA - Storm Lake PD
 Illinois Attorney General
 IN - Angola PD
+IN - West Baden Springs PD
 Indian Hill OH PD
 Indian Hills KY PD
 Indiana Department of Corrections
@@ -1970,7 +1968,6 @@ Kingston Springs TN PD
 Kingston TN PD
 Knox County IL SO
 Knox County TN SO
-Knoxville TN PD [Inactive]
 Kokomo IN PD
 La Grange MO PD
 La Grange Park IL PD
@@ -2060,6 +2057,7 @@ Middle Tennessee State TN PD
 Middlebury IN PD
 Midlothian IL PD
 Milan MI PD
+Millcreek Twp PA PD
 Milltown IN PD
 Milton IN PD
 Mineral Area Drug Task Force MO
