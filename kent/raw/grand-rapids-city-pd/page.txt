@@ -6,7 +6,7 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Tue Dec 29 2026
+Last updated: Wed Dec 30 2026
 
 Overview
 
@@ -106,13 +106,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-681,240
+686,597
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
 Total user search sessions over the last 30 days.
 
-693
+708
 
 Hotlists Alerted On
 
@@ -124,16 +124,16 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,389
+4,344
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Weapons Offense (Guns/Shots Fired)
 Wanted Person (Arrest Warrant/Fugitive)
+Drugs/Narcotics
 Motor Vehicle Theft/Stolen
 Obstructing the Police (Fleeing/Eluding)
-Drugs/Narcotics
 
 Sharing Network Data With
 
@@ -384,7 +384,6 @@ Clayton MO PD
 Clayton Township PD MI
 Clermont County SO - OH
 Cleveland Heights OH PD
-Cleveland OH Division of Police
 Clinton County IA SO
 Clinton County MI SO
 Clinton County SO - OH
@@ -874,7 +873,6 @@ Lake Geneva WI PD
 Lake In The Hills IL PD
 Lake St. Louis MO PD
 Lake Villa IL PD
-Lake Zurich IL PD
 Lakeland FL PD
 Lakemore OH PD
 Lakeside Park-Crestview Hills KY PD
@@ -1627,7 +1625,6 @@ Wapakoneta OH PD
 Wapello County IA SO
 Warner Robins GA PD
 Warren County KY SO
-Warren County MO SO
 Warren County OH SO
 Warren County TN SO
 Warren MI PD
@@ -1750,7 +1747,6 @@ Receiving Network Data From
 Organizations sharing their data with Grand Rapids MI PD.
 
 Germantown OH PD
-IN - West Baden Springs PD
 [Federal] Indiana Dunes National Park IN PD
 [Federal] Tennessee Valley Authority Police
 [Federal] Wright Patterson OH Air Force Base
@@ -2218,6 +2214,7 @@ IA - Storm Lake PD
 Illinois Attorney General
 IN - Angola PD
 IN - Noble County Prosecutors
+IN - West Baden Springs PD
 Indian Hill OH PD
 Indian Hills KY PD
 Indian River County FL SO
@@ -2273,7 +2270,6 @@ Kittle Property Group (IN)
 Knox County IL SO
 Knox County IN SO
 Knox County TN SO
-Knoxville TN PD [Inactive]
 La Grange Park IL PD
 Lackawanna City NY PD
 Lafayette IN PD
@@ -2405,6 +2401,7 @@ Middlebury IN PD
 Midlothian IL PD
 Milan MI PD
 Milan TN PD
+Millcreek Twp PA PD
 Milltown IN PD
 Milton IN PD
 Minster OH PD

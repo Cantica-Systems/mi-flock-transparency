@@ -5,7 +5,7 @@ Visit Flock
 Grandville PD MI
 Transparency Portal
 
-Last updated: Tue Dec 29 2026
+Last updated: Wed Dec 30 2026
 
 Overview
 
@@ -106,7 +106,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-303,370
+307,473
 
 Number of Searches
 
@@ -124,7 +124,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-306
+304
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -132,8 +132,8 @@ Offense Types used for LPR searches in the last 30 days.
 Drugs/Narcotics
 Larceny/Theft Offenses
 Burglary/Breaking & Entering
+Motor Vehicle Theft/Stolen
 Assault/Battery Offenses
-Child Abuse/Neglect
 
 Sharing Network Data With
 
@@ -378,7 +378,6 @@ Clay County FL SO
 Clayton MO PD
 Clayton Township PD MI
 Cleveland Heights OH PD
-Cleveland OH Division of Police
 Clinton County IA SO
 Clinton County MI SO
 Clinton County SO - OH
@@ -859,7 +858,6 @@ Lake Geneva WI PD
 Lake In The Hills IL PD
 Lake St. Louis MO PD
 Lake Villa IL PD
-Lake Zurich IL PD
 Lakeland FL PD
 Lakemore OH PD
 Lakeside Park-Crestview Hills KY PD
@@ -1599,7 +1597,6 @@ Wapakoneta OH PD
 Wapello County IA SO
 Warner Robins GA PD
 Warren County KY SO
-Warren County MO SO
 Warren County OH SO
 Warren County TN SO
 Warren MI PD
@@ -1847,6 +1844,7 @@ Michigan City IN PD
 Michigan State Police
 Midlothian IL PD
 Milan MI PD
+Millcreek Twp PA PD
 Monon IN PD
 Monroe County MI SO
 Monroe County WI SO

@@ -6,7 +6,7 @@ Visit Flock
 Kentwood MI PD
 Transparency Portal
 
-Last updated: Tue Dec 29 2026
+Last updated: Wed Dec 30 2026
 
 Overview
 
@@ -73,13 +73,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-876,977
+887,257
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-413
+410
 
 Hotlists Alerted On
 
@@ -91,7 +91,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,439
+3,371
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -796,7 +796,6 @@ Lake Geneva WI PD
 Lake In The Hills IL PD
 Lake St. Louis MO PD
 Lake Villa IL PD
-Lake Zurich IL PD
 Lakeland FL PD
 Lakemore OH PD
 Lakeside Park-Crestview Hills KY PD

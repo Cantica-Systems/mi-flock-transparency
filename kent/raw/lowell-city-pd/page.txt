@@ -5,7 +5,7 @@ Visit Flock
 Lowell MI PD
 Transparency Portal
 
-Last updated: Tue Dec 29 2026
+Last updated: Wed Dec 30 2026
 
 Overview
 
@@ -82,13 +82,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-124,626
+125,667
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-27
+28
 
 Hotlists Alerted On
 
@@ -100,7 +100,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-107
+112
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -444,6 +444,7 @@ Michigan City IN PD
 Michigan State Police
 Midlothian IL PD
 Milan MI PD
+Millcreek Twp PA PD
 Monon IN PD
 Monroe County MI SO
 Monroe County WI SO

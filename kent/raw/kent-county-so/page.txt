@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Tue Dec 29 2026
+Last updated: Wed Dec 30 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,759,278
+1,769,143
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,217
+1,241
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,358
+5,274
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -1028,6 +1028,7 @@ Middle Tennessee State TN PD
 Middlebury IN PD
 Midlothian IL PD
 Milan MI PD
+Millcreek Twp PA PD
 Milton IN PD
 Minster OH PD
 Miramar FL PD
@@ -1207,6 +1208,7 @@ Shelby Township MI PD
 Shelbyville IN PD
 Sidney OH PD
 Sikeston MO DPS
+Silver Spring Township PA PD
 Slinger WI PD
 Smyrna TN PD
 Solon OH PD
