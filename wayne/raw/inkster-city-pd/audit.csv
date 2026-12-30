@@ -1,6 +1,4 @@
 "id","searchDate","networkCount","offenseType"
-"77b32030-650a-49cb-8789-c86009f2a7ba","2026-11-29T01:47:35.241Z","264","Weapons Offense (Guns/Shots Fired)"
-"1126b03a-df34-41b0-b098-071d4e1606e2","2026-11-29T02:00:55.936Z","4","Weapons Offense (Guns/Shots Fired)"
 "bfde5dff-5e14-4e1c-9ef3-56d1245195b4","2026-12-01T01:30:05.138Z","5","Illegal Dumping/Littering"
 "2adc8e3a-c196-4556-bbfb-3ceeeb762e45","2026-12-02T09:24:12.741Z","214","Larceny/Theft Offenses"
 "026ec21c-c7ed-412b-be10-d5d52b914532","2026-12-05T00:26:42.901Z","2","Larceny/Theft Offenses"
@@ -39,3 +37,6 @@
 "a70c7726-9cf4-4a9f-9e8a-4def1076718d","2026-12-25T20:11:08.197Z","223","Child Abuse/Neglect"
 "f8f2abe8-c397-4785-b28b-0b432f7357b4","2026-12-28T21:36:55.076Z","280","Criminal Motor Vehicle Offense (incl. Road Rage/Reckless)"
 "9f9659a3-e4cd-43cf-b4e3-b1e727cb0cc7","2026-12-28T21:40:41.911Z","280","Criminal Motor Vehicle Offense (incl. Road Rage/Reckless)"
+"10b7f616-32cf-499b-b492-fe6ea310dc90","2026-12-29T04:39:17.594Z","8","Motor Vehicle Theft/Stolen"
+"661c6b68-237f-4188-aec1-3b381afab9d8","2026-12-29T05:54:38.762Z","8","Motor Vehicle Theft/Stolen"
+"cff3e688-8efd-4f27-b617-4106aea701f7","2026-12-29T12:49:43.550Z","4","Motor Vehicle Theft/Stolen"
