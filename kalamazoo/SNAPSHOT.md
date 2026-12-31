@@ -1,11 +1,11 @@
 # Kalamazoo County Flock snapshots
 
-Last updated: 2026-12-30 21:06 UTC
+Last updated: 2026-12-31 21:03 UTC
 
 | Agency | Updated | Cameras | Vehicles (30d) | Searches | Hotlist hits | Outbound | Inbound | New audit rows |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [Kalamazoo MI PD](data/kalamazoo-city-pd/) | Tue Dec 29 2026 | 40 | 575,458 | 809 | 5,988 | 7 | — | 10 |
-| [Portage MI PD](data/portage-city-pd/) | Wed Dec 30 2026 | 31 | 842,989 | 210 | 3,805 | 2,425 | — | 4 |
+| [Kalamazoo MI PD](data/kalamazoo-city-pd/) | Wed Dec 30 2026 | 40 | 578,011 | 817 | 5,882 | 7 | — | 38 |
+| [Portage MI PD](data/portage-city-pd/) | Thu Dec 31 2026 | 31 | 847,849 | 214 | 3,800 | 2,427 | — | 12 |
 
 Search audits are append-only monthly CSVs (`data/<agency>/YYYY-MM.csv`), partitioned on search time.
 Share lists are the current portal snapshot; `git log -p` is the history.

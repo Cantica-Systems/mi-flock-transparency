@@ -6,7 +6,7 @@ Visit Flock
 Portage MI PD
 Transparency Portal
 
-Last updated: Wed Dec 30 2026
+Last updated: Thu Dec 31 2026
 
 Overview
 
@@ -69,13 +69,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-842,989
+847,849
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-210
+214
 
 Hotlists Alerted On
 
@@ -87,7 +87,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,805
+3,800
 
 Sharing Network Data With
 
@@ -1665,6 +1665,7 @@ Oak Ridge TN PD
 Oakbrook Terrace IL PD
 Oakland County MI SO
 Oakland IL PD
+Oakland TN PD
 Oakwood IL PD
 Oakwood Village OH PD (Cuyahoga)
 Oberlin OH PD
@@ -1862,6 +1863,7 @@ Poynette WI PD
 Prairie Du Chien WI PD
 Prairie Grove IL PD
 Pratt County KS SO
+Prattville AL PD
 Preble County OH SO
 Prescott AZ PD
 Prince William County VA PD
