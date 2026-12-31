@@ -1,10 +1,10 @@
 # Muskegon County Flock snapshots
 
-Last updated: 2026-12-30 21:06 UTC
+Last updated: 2026-12-31 21:03 UTC
 
 | Agency | Updated | Cameras | Vehicles (30d) | Searches | Hotlist hits | Outbound | Inbound | New audit rows |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| [Muskegon MI PD](data/muskegon-city-pd/) | Wed Dec 30 2026 | 22 | 338,779 | 65 | 2,071 | — | — | 3 |
+| [Muskegon MI PD](data/muskegon-city-pd/) | Thu Dec 31 2026 | 22 | 339,226 | 66 | 2,061 | — | — | 1 |
 
 Search audits are append-only monthly CSVs (`data/<agency>/YYYY-MM.csv`), partitioned on search time.
 Share lists are the current portal snapshot; `git log -p` is the history.
