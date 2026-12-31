@@ -662,3 +662,48 @@ c356fc9f-6db1-4a99-a19c-ba155a45fd06,***,2026-12-29T19:10:46.874Z,1305,Motor Veh
 6eb0f95c-3ce1-4993-9645-20232b53db2f,***,2026-12-29T21:35:46.062Z,1259,Drugs/Narcotics
 7b2d027a-a421-4f3e-8ee6-62fc78ddb743,***,2026-12-29T22:05:32.689Z,1305,Motor Vehicle Theft/Stolen
 aaa1898a-ea8f-4d8a-98c9-3b92f1325a4f,***,2026-12-29T22:41:44.252Z,1259,Drugs/Narcotics
+6b921d6e-51db-4021-9195-cde4e80bf325,***,2026-12-30T00:33:39.899Z,235,Assault/Battery Offenses
+d6e8609e-e42b-4bec-a22b-77cbf64092c4,***,2026-12-30T00:52:27.319Z,1263,Robbery
+3454ee20-b93f-4d1d-b1ed-e80891548856,***,2026-12-30T01:00:09.935Z,1,Weapons Offense (Guns/Shots Fired)
+bf62ecd2-f2bb-4f5f-9dc1-d5bc32ba6c87,***,2026-12-30T01:05:16.726Z,1,Robbery
+e89761f1-b6b5-4fe2-9154-6318e6d634e9,***,2026-12-30T01:21:29.936Z,1260,Assault/Battery Offenses
+7c806fe1-bd42-49f3-a8e8-276ad49d1eed,***,2026-12-30T02:24:45.069Z,235,Wanted Person (Arrest Warrant/Fugitive)
+7fa73b28-44ee-4c0a-a190-d3d5aa2907a0,***,2026-12-30T02:35:34.677Z,1263,Robbery
+7ccf0597-392f-41fa-84b3-787f4ed07336,***,2026-12-30T02:38:45.186Z,1259,Drugs/Narcotics
+b70d020f-6ed3-4d4c-8dec-e4b7216946fe,***,2026-12-30T03:24:33.623Z,1,Obstructing the Police (Fleeing/Eluding)
+7124772b-cd08-4f09-a747-d45f62b25894,***,2026-12-30T03:46:40.536Z,1259,Drugs/Narcotics
+e4545ce5-590f-45d4-8450-135b8ea480c1,***,2026-12-30T04:08:43.578Z,1259,Drugs/Narcotics
+895a31ee-0286-4369-8299-2a056e8b31ee,***,2026-12-30T04:14:46.202Z,1259,Drugs/Narcotics
+1f81009c-8762-4901-9b63-654e23310ed8,***,2026-12-30T05:29:51.573Z,1259,Drugs/Narcotics
+37dab99c-37c4-4d66-9225-01a643983a2d,***,2026-12-30T06:46:18.930Z,1305,Wanted Person (Arrest Warrant/Fugitive)
+b1ac3ae7-2f35-4c0c-a754-d9b5ab24291c,***,2026-12-30T06:48:28.358Z,1259,Obstructing the Police (Fleeing/Eluding)
+8f6a9766-dbd9-4caf-b606-bd86841ea4d2,***,2026-12-30T08:14:36.060Z,2,Obstructing the Police (Fleeing/Eluding)
+c33baf71-4c5e-4f61-913e-4bdb609434de,***,2026-12-30T10:25:47.047Z,235,Wanted Person (Arrest Warrant/Fugitive)
+0e8aa134-eabf-44ce-afce-b97d41f05a74,***,2026-12-30T12:08:17.762Z,235,Wanted Person (Arrest Warrant/Fugitive)
+e5957331-c217-45d3-afe6-2c82be62ec6e,***,2026-12-30T12:32:24.174Z,1263,Missing/Endangered Person/Runaway
+43f9d5f2-747f-4ced-ba2b-bebf453b39bb,***,2026-12-30T12:32:49.253Z,1263,Missing/Endangered Person/Runaway
+d992c83b-4e37-4918-8034-074fe860ff4c,***,2026-12-30T12:33:54.608Z,1263,Missing/Endangered Person/Runaway
+b1753ff4-9711-475d-9be4-aae76c547b0e,***,2026-12-30T12:33:57.764Z,1,Welfare Check
+4b5a8eef-9e7c-488d-86d5-1f88e38d31be,***,2026-12-30T12:49:38.874Z,235,Missing/Endangered Person/Runaway
+09969f07-c85e-433d-9a87-adf8092bd2dc,***,2026-12-30T13:24:21.382Z,24,Missing/Endangered Person/Runaway
+b5dad734-cc46-40eb-8368-31a53df1bf06,***,2026-12-30T13:45:51.373Z,1,Criminal Motor Vehicle Offense (incl. Road Rage/Reckless)
+08b565f2-ec93-4f5e-a39d-b8142ce037f2,***,2026-12-30T13:58:52.045Z,1,Drugs/Narcotics
+eadc09bc-c668-413b-9ef8-77e3ea33b0eb,***,2026-12-30T14:14:08.457Z,1,Wanted Person (Arrest Warrant/Fugitive)
+7e25f7ab-d6d2-4f16-a959-0d8daac6aae3,***,2026-12-30T14:38:47.914Z,1302,Stalking
+21273731-383f-4172-9a10-58dbc6ed01ef,***,2026-12-30T14:50:57.998Z,7,Motor Vehicle Theft/Stolen
+2fd47b6d-016d-4270-954d-cdd47270982d,***,2026-12-30T15:02:56.287Z,1305,Wanted Person (Arrest Warrant/Fugitive)
+4655379e-ca44-4754-ba1b-a340d06a6986,***,2026-12-30T15:40:48.281Z,1302,Stalking
+284442d9-8ade-4063-bb8c-e059955a7e2c,***,2026-12-30T15:47:26.924Z,24,Missing/Endangered Person/Runaway
+47e95461-cfb9-4f27-a3b5-aeaf43a66cef,***,2026-12-30T16:01:07.824Z,1302,Stalking
+66bdd897-bf4a-43f6-87f9-5a7754f05af3,***,2026-12-30T16:38:45.932Z,1,Weapons Offense (Guns/Shots Fired)
+f7204ae3-5d03-4d8b-8e4a-2a6ed4689c6a,***,2026-12-30T17:45:52.878Z,1259,Drugs/Narcotics
+bd87560d-ff70-43c2-935f-398a92a21f1f,***,2026-12-30T17:47:18.832Z,1301,Drugs/Narcotics
+cc524d39-36a4-4e2b-a2f8-a09479dc84ea,***,2026-12-30T18:20:22.150Z,1302,Stalking
+2ba8a670-995d-44fe-b15e-72c2657ddf55,***,2026-12-30T20:28:23.451Z,1259,Drugs/Narcotics
+86a15e89-937e-4be7-a5fb-8aa3246361ae,***,2026-12-30T21:13:14.219Z,1259,Drugs/Narcotics
+f00a33f0-7372-4c4d-a665-1a5c3286a049,***,2026-12-30T21:20:44.801Z,1259,Drugs/Narcotics
+8c69ddc7-eba2-4bbf-9dd9-12933505c867,***,2026-12-30T21:21:02.665Z,1302,Stalking
+17013121-2dc2-428a-a8b4-a3939e60f0e4,***,2026-12-30T21:33:39.783Z,1305,Wanted Person (Arrest Warrant/Fugitive)
+92544af3-a310-4275-8a51-a8aae23e6d1e,***,2026-12-30T22:13:26.576Z,1259,Drugs/Narcotics
+24a90237-a089-417f-9ac2-68e8c2ab3268,***,2026-12-30T22:22:26.027Z,1259,Drugs/Narcotics
+c63d1b13-e049-4bb0-b52f-0669e17ccdc5,***,2026-12-30T22:42:09.006Z,1259,Drugs/Narcotics

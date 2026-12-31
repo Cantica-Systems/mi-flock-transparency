@@ -6,7 +6,7 @@ Visit Flock
 Kent County MI SO
 Transparency Portal
 
-Last updated: Wed Dec 30 2026
+Last updated: Thu Dec 31 2026
 
 Overview
 
@@ -81,13 +81,13 @@ Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,769,143
+1,773,565
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-1,241
+1,226
 
 Hotlists Alerted On
 
@@ -99,7 +99,7 @@ Total Hotlist Alerts (Includes KCSO and Nationwide Partners)
 
 Total hotlist hits over the last 30 days.
 
-5,274
+5,299
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -107,8 +107,8 @@ Offense Types used for LPR searches in the last 30 days.
 Larceny/Theft Offenses
 Obstructing the Police (Fleeing/Eluding)
 Motor Vehicle Theft/Stolen
-Wanted Person (Arrest Warrant/Fugitive)
 Drugs/Narcotics
+Wanted Person (Arrest Warrant/Fugitive)
 
 Sharing Network Data With
 
@@ -136,6 +136,7 @@ Auburn Hills MI PD
 Austin County TX SO
 Barberton OH PD
 Barry County MI SO
+Bartow County GA SO
 Battle Creek MI PD
 Bedford County TN SO
 Bedford VA PD
@@ -144,6 +145,7 @@ Bethel Park PA PD
 Beverly Hills MI PD
 Big Bend WI PD
 Birmingham MI PD
+Bixby OK PD
 Blackman/Leoni Public Safety MI
 Bloomfield NM PD
 Bloomfield Twp MI PD
@@ -310,6 +312,7 @@ Indiana State Police IN PD
 Inkster MI PD
 Jackson County MI SO
 Jackson MI PD
+Jackson Township OH PD (Stark County)
 Jackson WI PD
 Jacksonville IL PD
 Jasper County Sheriff IA
@@ -426,6 +429,7 @@ Oak Creek WI PD
 Oak Lawn IL PD
 Oak Park MI Dept of Public Safety
 Oakland County MI SO
+Oakland TN PD
 Ocean Springs MS PD
 Oceana County MI SO
 Ogle County IL SO
@@ -436,9 +440,11 @@ OH - Williamsburg PD
 Ohio Bureau of Criminal Investigation
 Ohio County SO WV
 Ohio Department of Rehabilitation and Correction - Office of the Chief Inspector
+Ohio Investigative Unit (Ohio DPS)
 Ohio State Highway Patrol
 Ontonagon County MI SO
 Oregon OH PD
+Orlando FL PD
 Orleans County NY SO
 Ottawa County MI SO
 Ouachita Parish LA SO
@@ -460,6 +466,7 @@ Pokagon Tribal MI PD
 Port Huron MI PD
 Portage County WI SO
 Portage MI PD
+Prattville AL PD
 Pulaski County IN SO
 Purdue University IN PD
 Putnam County TN SO
@@ -467,6 +474,7 @@ Radcliff KY PD
 Raleigh NC PD
 Randolph County IN SO
 Redford Twp MI PD
+Richfield OH PD
 Richland County SC SO
 Richland Village MI PD
 Richmond MO PD
@@ -524,6 +532,7 @@ Tarpon Springs FL PD
 Taylor MI PD
 Terre Haute IN PD
 Texas Department of Public Safety
+Texas Financial Crimes Intelligence Center
 The Tribal Police of the Grand Traverse Band of Ottawa & Chippewa Indians MI
 Thornton CO PD
 Three Rivers MI PD
@@ -707,6 +716,7 @@ Clarksville IN PD
 Clawson MI PD
 Cleveland Metro Parks OH PD
 Clinton County SO - OH
+Clinton TN PD
 Clinton Township MI PD
 Clio MI PD
 Cobb County GA PD
@@ -836,7 +846,6 @@ Grand Valley State University MI
 Grandville PD MI
 Grant County IN SO
 Graves County KY SO
-Grayslake IL PD
 Green Township OH PD
 Greencastle IN PD
 Greene County OH SO
@@ -1108,6 +1117,7 @@ OH- Springfield Township PD (Hamilton Co)
 Ohio County SO WV
 Ohio Department of Rehabilitation and Correction - Office of the Chief Inspector
 Olmsted Falls OH PD
+Ontonagon County MI SO
 Orange Beach AL PD
 Orange County FL SO
 Oregon OH PD
@@ -1185,6 +1195,7 @@ Roseville MI PD
 Ross Township PA PD
 Rossford OH PD
 Royal Oak MI PD
+Russellville KY PD
 Saginaw County MI SO
 Saginaw MI PD
 Saint Clair Shores MI PD
@@ -1270,6 +1281,7 @@ Troy MI PD
 Truesdale MO PD
 Tuscarawas County OH SO
 Ulysses KS PD
+Union County KY SO
 University Circle OH PD
 Valparaiso IN PD
 Van Buren MI PD

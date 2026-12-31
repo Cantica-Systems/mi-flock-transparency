@@ -6,7 +6,7 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Wed Dec 30 2026
+Last updated: Thu Dec 31 2026
 
 Overview
 
@@ -106,7 +106,7 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-686,597
+690,205
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
@@ -124,7 +124,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,344
+4,362
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -2124,7 +2124,6 @@ Grandville PD MI
 Grant County IN SO
 Grantville GA PD
 Gray GA PD
-Grayslake IL PD
 Green Township OH PD
 Greenbrier TN PD
 Greencastle IN PD
