@@ -6,7 +6,7 @@ Visit Flock
 Portage MI PD
 Transparency Portal
 
-Last updated: Thu Dec 31 2026
+Last updated: Fri Jan 01 2027
 
 Overview
 
@@ -69,13 +69,13 @@ Vehicles detected in the last 30 days
 
 Number of unique plate reads over the last 30 days.
 
-847,849
+842,714
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-214
+213
 
 Hotlists Alerted On
 
@@ -87,7 +87,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-3,800
+3,802
 
 Sharing Network Data With
 
@@ -1089,7 +1089,6 @@ Jefferson County OH SO
 Jefferson County SO IN
 Jefferson County TN SO
 Jefferson County WI SO
-Jefferson Township OH PD
 Jeffersontown KY PD
 Jeffersonville IN PD
 Jennings County IN SO
