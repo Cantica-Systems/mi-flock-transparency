@@ -6,7 +6,7 @@ Visit Flock
 Wyoming MI PD
 Transparency Portal
 
-Last updated: Wed Dec 30 2026
+Last updated: Thu Dec 31 2026
 
 Overview
 
@@ -97,13 +97,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-1,101,688
+1,110,586
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-226
+212
 
 Hotlists Alerted On
 
@@ -115,7 +115,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-5,838
+5,912
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -123,8 +123,8 @@ Offense Types used for LPR searches in the last 30 days.
 Hit and Run/Car Accident
 Missing/Endangered Person/Runaway
 Obstructing the Police (Fleeing/Eluding)
-Weapons Offense (Guns/Shots Fired)
 Motor Vehicle Theft/Stolen
+Burglary/Breaking & Entering
 
 Sharing Network Data With
 
@@ -1938,7 +1938,6 @@ Grand Rapids MI PD
 Grand Traverse County MI SO
 Grandville PD MI
 Grant County IN SO
-Grayslake IL PD
 Green Township OH PD
 Greenbrier TN PD
 Greencastle IN PD

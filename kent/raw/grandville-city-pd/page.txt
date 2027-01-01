@@ -5,7 +5,7 @@ Visit Flock
 Grandville PD MI
 Transparency Portal
 
-Last updated: Thu Dec 31 2026
+Last updated: Fri Jan 01 2027
 
 Overview
 
@@ -106,13 +106,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-312,022
+316,090
 
 Number of Searches
 
 Total user search sessions over the last 30 days.
 
-70
+76
 
 Hotlists Alerted On
 
@@ -124,15 +124,15 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-307
+306
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
 
 Drugs/Narcotics
 Burglary/Breaking & Entering
-Larceny/Theft Offenses
 Motor Vehicle Theft/Stolen
+Larceny/Theft Offenses
 Assault/Battery Offenses
 
 Sharing Network Data With

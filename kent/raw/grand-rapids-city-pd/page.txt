@@ -6,7 +6,7 @@ Visit Flock
 Grand Rapids MI PD
 Transparency Portal
 
-Last updated: Thu Dec 31 2026
+Last updated: Fri Jan 01 2027
 
 Overview
 
@@ -106,13 +106,13 @@ Unique Vehicles Detected
 
 Number of unique plate reads over the last 30 days.
 
-690,205
+692,730
 
 Number of Searches (One vehicle may include multiple searches per incident by multiple users)
 
 Total user search sessions over the last 30 days.
 
-708
+709
 
 Hotlists Alerted On
 
@@ -124,7 +124,7 @@ Number of Hotlist Hits
 
 Total hotlist hits over the last 30 days.
 
-4,362
+4,361
 Top Offense Types
 
 Offense Types used for LPR searches in the last 30 days.
@@ -783,6 +783,7 @@ Jackson County MI SO
 Jackson County MS SO
 Jackson MI PD
 Jackson MO PD
+Jackson Township OH PD (Stark County)
 Jackson WI PD
 Jacksonville IL PD
 Janesville WI PD
@@ -1178,6 +1179,7 @@ Oak Lawn IL PD
 Oak Park MI Dept of Public Safety
 Oak Ridge TN PD
 Oakland County MI SO
+Oakland TN PD
 Obetz OH PD
 Obion County TN SO
 Ocean Springs MS PD
@@ -1211,6 +1213,7 @@ Ohio Attorney General's Office - OOCIC
 Ohio Bureau of Criminal Investigation
 Ohio County SO WV
 Ohio Department of Rehabilitation and Correction - Office of the Chief Inspector
+Ohio Investigative Unit (Ohio DPS)
 Ohio State Fire Marshal
 Ohio State Highway Patrol
 OK - Washita County SO
@@ -1225,6 +1228,7 @@ Orange Beach AL PD
 Orangeburg Department of Public Safety SC
 Oregon OH PD
 Orland Hills IL PD
+Orlando FL PD
 Orleans County NY SO
 Orting WA PD
 Osage Beach MO PD
@@ -1309,6 +1313,7 @@ Powell OH PD
 Prairie Du Chien WI PD
 Prairie Grove IL PD
 Pratt County KS SO
+Prattville AL PD
 Prescott AZ PD
 Prince William County VA PD
 Pulaski County MO SO

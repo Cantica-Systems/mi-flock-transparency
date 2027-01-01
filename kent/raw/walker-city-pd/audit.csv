@@ -1,7 +1,4 @@
 "id","searchDate","networkCount","offenseType"
-"f8f72d06-fc19-47db-bd7e-c084ee13a7f4","2026-12-01T14:24:23.899Z","5","Financial Crime (Embezzlement/Fraud)"
-"af25b1e8-f41a-47ca-9993-d0b246b878d4","2026-12-01T15:35:50.985Z","23","Financial Crime (Embezzlement/Fraud)"
-"3bbc708f-cbd3-47a0-bebb-803265fcaf9b","2026-12-01T17:09:22.546Z","4","Financial Crime (Embezzlement/Fraud)"
 "c9bceba7-22b8-49d7-baf0-a5c9809796df","2026-12-02T15:07:50.441Z","23","Drugs/Narcotics"
 "7d249d1a-d5fe-4714-90bc-29c35e15c88f","2026-12-02T16:50:21.894Z","23","Drugs/Narcotics"
 "5d1d5038-1c04-410a-aa3f-3d3188e09486","2026-12-02T17:32:35.674Z","23","Drugs/Narcotics"
@@ -63,3 +60,5 @@
 "98f3878c-3859-489a-a52c-989b438a7078","2026-12-23T04:34:09.527Z","14","Obstructing the Police (Fleeing/Eluding)"
 "2b0b2fa6-b2e8-4922-acdd-821d6f7898db","2026-12-23T14:26:25.657Z","23","Larceny/Theft Offenses"
 "163dcd2e-c1bb-4ace-b029-940817206d12","2026-12-29T17:37:03.021Z","2","Larceny/Theft Offenses"
+"472baf70-5903-42a3-9df6-d6443595ca88","2026-12-31T06:04:21.041Z","2","Assault/Battery Offenses (Domestic)"
+"e1269d1b-fe3c-4b94-84c5-f4089a5baee6","2026-12-31T06:09:48.189Z","23","Assault/Battery Offenses (Domestic)"
